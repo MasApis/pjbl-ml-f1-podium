@@ -6,7 +6,7 @@
 | Agent/model | OpenCode — baidu/ernie-5.5-flash-preview:free |
 | Tanggal mulai | 2026-12-03 00:52 |
 | Tanggal selesai | 2026-12-03 01:00 |
-| Commit | `<diisi setelah commit>` |
+| Commit | `c4a536a` |
 | Status | `review` |
 
 ## Tujuan
@@ -88,5 +88,5 @@ Hasil:
 
 ## Tindak lanjut
 
-- [ ] Isi hash commit setelah commit.
+- [x] Isi hash commit setelah commit (`c4a536a`).
 - [ ] T-08 (rakit proposal) akan memakai file ini sebagai bagian 2–3 proposal.

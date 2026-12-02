@@ -127,7 +127,7 @@ Satu baris hanya boleh diubah oleh pemilik ticket-nya.
 | T-02 | Unduh dataset & sumber data | Azizul Rizki Mahadi | selesai | [doc](progress/T-02_dataset.md) | `90bc983` | 2026-12-02 |
 | T-03 | Data dictionary & angka formulir | Azizul Rizki Mahadi | selesai | [doc](progress/T-03_data-dictionary.md) | `d412c6f` | 2026-12-02 |
 | T-04 | Pendaftaran metode & dataset | Abdul Hafidz | selesai | [doc](progress/T-04_pendaftaran.md) | `c2096c4` | 2026-12-03 |
-| T-05 | Rumusan masalah & metrik | Abdul Hafidz | review | [doc](progress/T-05_rumusan-masalah.md) | — | 2026-12-03 |
+| T-05 | Rumusan masalah & metrik | Abdul Hafidz | review | [doc](progress/T-05_rumusan-masalah.md) | `c4a536a` | 2026-12-03 |
 | T-06 | Teori Decision Tree | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-07 | Teori baseline & metrik | Azizul Rizki Mahadi | belum | — | — | — |
 | T-08 | Rakit proposal & slide singkat | Abdul Hafidz | belum | — | — | — |
