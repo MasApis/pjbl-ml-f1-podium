@@ -123,7 +123,7 @@ Satu baris hanya boleh diubah oleh pemilik ticket-nya.
 | ID | Ticket | Pemilik | Status | Dokumen | Commit | Tanggal |
 |---|---|---|---|---|---|---|
 | T-00 | Starter proyek (prasyarat) | AI scaffolder | selesai | [doc](progress/T-00_starter.md) | `8ed874a` | 2026-12-02 |
-| T-01 | Verifikasi repo & lingkungan | Abdul Hafidz | review | [doc](progress/T-01_verifikasi-lingkungan.md) | — | 2026-12-02 |
+| T-01 | Verifikasi repo & lingkungan | Abdul Hafidz | review | [doc](progress/T-01_verifikasi-lingkungan.md) | `dbfa583` | 2026-12-02 |
 | T-02 | Unduh dataset & sumber data | Azizul Rizki Mahadi | belum | — | — | — |
 | T-03 | Data dictionary & angka formulir | Azizul Rizki Mahadi | belum | — | — | — |
 | T-04 | Pendaftaran metode & dataset | Abdul Hafidz | belum | — | — | — |
