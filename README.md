@@ -155,7 +155,7 @@ Satu baris hanya boleh diubah oleh pemilik ticket-nya.
 | T-30 | Latihan tanya jawab | Abdul Hafidz | belum | — | — | — |
 | T-31 | Paket ZIP & pengumpulan | Abdul Hafidz | belum | — | — | — |
 | T-32 | Penyesuaian komposisi kelompok | Abdul Hafidz | selesai | [doc](progress/T-32_penyesuaian-komposisi-kelompok.md) | `87d2a9e` | 2026-12-02 |
-| T-33 | Revisi komposisi & pemerataan porsi | Abdul Hafidz | selesai | [doc](progress/T-33_revisi-komposisi-kelompok.md) | — | 2026-12-02 |
+| T-33 | Revisi komposisi & pemerataan porsi | Abdul Hafidz | selesai | [doc](progress/T-33_revisi-komposisi-kelompok.md) | `9b081fe` | 2026-12-02 |
 
 ## Catatan
 
