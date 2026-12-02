@@ -5,9 +5,9 @@
 | Pemilik | Abdul Hafidz |
 | Agent/model | OpenCode — DeepSeek V4.1 Flash Free |
 | Tanggal mulai | 2026-12-03 00:05 |
-| Tanggal selesai | 2026-12-03 00:15 |
+| Tanggal selesai | 2026-12-03 00:35 |
 | Commit | `c2096c4` |
-| Status | `review` |
+| Status | `selesai` |
 
 ## Tujuan
 
@@ -45,8 +45,8 @@ Classroom, serta menyimpan tangkapan layar bukti pengiriman.
 
 | Path | Isi | Status |
 |---|---|---|
-| `docs/pendaftaran.md` | isian Lampiran A lengkap + status alokasi `menunggu` | diperbarui |
-| `docs/bukti/pendaftaran_YYYYMMDD.png` | tangkapan layar form terkirim | belum ada — diunggah manusia |
+| `docs/pendaftaran.md` | isian Lampiran A lengkap + status alokasi `menunggu` → kini `sudah dikirim, disetujui` | diperbarui |
+| `docs/bukti/Screenshot_2026-12-03_00-20-09.png` | tangkapan layar form terkirim (03-12-2026 00:20) | diunggah manusia |
 | `progress/T-04_pendaftaran.md` | catatan pelaksanaan T-04 | dibuat |
 
 ## Angka/hasil penting
@@ -112,10 +112,8 @@ Pemeriksaan silang angka (dibaca langsung dari kedua file):
 
 ## Tindak lanjut
 
-- [ ] **Manusia (ketua):** kirim Google Form pendaftaran dan unggah ke Google Classroom
-      sesuai tenggat; isi "Tanggal dan waktu pengiriman" di `docs/pendaftaran.md`.
-- [ ] **Manusia (ketua):** simpan tangkapan layar bukti sebagai
-      `docs/bukti/pendaftaran_YYYYMMDD.png`.
-- [ ] **Manusia (ketua):** perbarui Status alokasi di `docs/pendaftaran.md` setelah
-      dosen mengonfirmasi (diterima/ditolak). Kalau ditolak/metode sudah diambil kelompok
-      lain: berhenti dan tanya ketua/dosen — jangan mengganti sendiri (AGENTS.md §5).
+- [x] **Manusia (ketua):** kirim Google Form pendaftaran dan unggah ke Google Classroom
+      — selesai 03-12-2026 00:20, tercatat di `docs/pendaftaran.md`.
+- [x] **Manusia (ketua):** simpan tangkapan layar bukti —
+      `docs/bukti/Screenshot_2026-12-03_00-20-09.png`.
+- [x] **Manusia (ketua):** perbarui Status alokasi — `sudah dikirim`, metode **disetujui**.
