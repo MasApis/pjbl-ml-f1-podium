@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data mentah & hasil olahan (unduh ulang lewat scripts/download_data.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Artefak model (dibuat ulang, tidak di-commit)
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Paket pengumpulan (dibuat ulang oleh T-31)
+dist/
+
+# Kredensial & data pribadi
+.env
+.env.*
+kaggle.json
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
