@@ -5,7 +5,7 @@
 
 | Tanggal | Topik | Anggota yang hadir | Ringkasan arahan dosen | Tindak lanjut | Bukti |
 |---|---|---|---|---|---|
-| | | | | | |
+| 2026-12-02 | Verifikasi repositori dan lingkungan kerja (status awal, bukan konsultasi dosen) | Abdul Hafidz (dibantu AI) | Repo berjalan: `.venv` + `requirements.txt` terpasang, `jupyter` dan eksekusi notebook OK, `.gitignore` menutup `.venv`, `data/raw`, model biner, dan kredensial. | Bagikan folder repo ke 4 anggota lain (belum; butuh manusia). | [`progress/T-01_verifikasi-lingkungan.md`](../progress/T-01_verifikasi-lingkungan.md) |
 
 ## Status bimbingan
 

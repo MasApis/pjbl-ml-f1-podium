@@ -4,4 +4,4 @@
 
 | Tanggal | Agent/model | Ticket | Ringkasan prompt | File diubah | Cara verifikasi |
 |---|---|---|---|---|---|
-| | | | | | |
+| 2026-12-02 | OpenCode — DeepSeek V4.1 Flash Free | T-01 | Verifikasi repositori dan lingkungan kerja: buat venv, pasang requirements, cek Jupyter/notebook, cek `.gitignore`, freeze versi. | `requirements.txt`, `docs/konsultasi.md`, `progress/T-01_verifikasi-lingkungan.md` | `python -c "import pandas, sklearn, matplotlib, seaborn"`, `jupyter --version`, `git check-ignore`, uji `nbclient` |
