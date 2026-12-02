@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-14 — Evaluasi final pada data uji
 
 | | |
 |---|---|
-| **Pemilik** | Abdul Hafidz |
+| **Pemilik** | Azizul Rizki Mahadi |
 | **Prasyarat** | T-13 selesai |
 | **Estimasi** | 2–3 jam |
 

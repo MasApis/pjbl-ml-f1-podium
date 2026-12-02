@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-12 — Latih tiga model dan validasi silang awal
 
 | | |
 |---|---|
-| **Pemilik** | Farhan Dwi Saputra |
+| **Pemilik** | Muhammad Al Fikri Akbar |
 | **Prasyarat** | T-11 selesai |
 | **Estimasi** | 2–3 jam |
 

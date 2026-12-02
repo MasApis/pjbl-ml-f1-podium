@@ -46,15 +46,16 @@ Agent yang melewati urutan ini dianggap belum siap bekerja dan **tidak boleh** m
 
 | Nama | Peran | Fokus utama |
 |---|---|---|
-| **Abdul Hafidz** | Ketua kelompok | Koordinasi dosen, pendaftaran, proposal, integrasi laporan, pustaka, Q&A, pengumpulan ZIP, evaluasi model, analisis kesalahan, kesimpulan, slide |
-| **Muhammad Al Fikri Akbar** | Data, pra-pemrosesan & pipeline | Dataset, sumber/lisensi, data dictionary, notebook EDA, bab data & EDA, `src/features.py`, split waktu, pipeline anti-leakage, model tersimpan, demo |
-| **Farhan Dwi Saputra** | Model, tuning & teori | Notebook modeling, grid search, Decision Tree dari nol, feature importance, teori Decision Tree dan baseline |
+| **Abdul Hafidz** | Ketua kelompok | Koordinasi dosen, pendaftaran, proposal, bab pendahuluan, integrasi laporan, pustaka, review kode, Q&A, pengumpulan ZIP |
+| **Muhammad Al Fikri Akbar** | Model & pipeline | Teori Decision Tree, `src/features.py`, split waktu, pipeline anti-leakage, modeling, tuning, feature importance, Decision Tree dari nol, metodologi, demo |
+| **Azizul Rizki Mahadi** | Data & evaluasi | Dataset, sumber/lisensi, data dictionary, EDA, teori baseline, evaluasi model, analisis kesalahan, kesimpulan, bab data & hasil, review laporan, slide |
 
 Kepemilikan ticket per orang ada di `tickets/README.md` dan di header setiap file ticket.
 **Satu ticket hanya punya satu pemilik dan satu file.**
 
-Catatan: soal menyebut kelompok 3–4 orang, jadi komposisi 3 orang sudah sesuai. Perubahan
-komposisi (Alfa Julyana dan Azizul Rizki Mahadi keluar) dicatat di `progress/reassign.md`.
+Catatan: soal menyebut kelompok 3–4 orang, jadi komposisi 3 orang sudah sesuai. Riwayat
+perubahan komposisi (Alfa Julyana dan Farhan Dwi Saputra keluar) ada di
+`progress/reassign.md`.
 
 ---
 
@@ -65,7 +66,7 @@ komposisi (Alfa Julyana dan Azizul Rizki Mahadi keluar) dicatat di `progress/rea
 Pada pesan pertama setiap sesi, agent **wajib** bertanya:
 
 > "Saya mewakili siapa? Sebutkan salah satu dari: Abdul Hafidz,
-> Muhammad Al Fikri Akbar, Farhan Dwi Saputra."
+> Muhammad Al Fikri Akbar, Azizul Rizki Mahadi."
 
 Agent **tidak boleh** menebak, mengasumsikan "ketua", atau memakai nama dari sesi sebelumnya.
 
@@ -86,21 +87,21 @@ yang dicatat. Verifikasi ini wajib ditulis di awal jawaban:
 
 ```
 Identitas: Muhammad Al Fikri Akbar
-Ticket: T-09
-Status izin: DIIZINKAN (pemilik T-09 = Muhammad Al Fikri Akbar)
+Ticket: T-10
+Status izin: DIIZINKAN (pemilik T-10 = Muhammad Al Fikri Akbar)
 ```
 
 Kalau bukan miliknya:
 
 ```
 Identitas: Muhammad Al Fikri Akbar
-Ticket: T-13
-Status izin: DITOLAK — T-13 milik Farhan Dwi Saputra.
-Saya tidak boleh mengerjakannya. Silakan minta Farhan (atau agent yang mewakilinya).
+Ticket: T-14
+Status izin: DITOLAK — T-14 milik Azizul Rizki Mahadi.
+Saya tidak boleh mengerjakannya. Silakan minta Azizul (atau agent yang mewakilinya).
 ```
 
 Aturan ini **mutlak dan berlaku juga untuk ketua**. Abdul tidak boleh mengerjakan ticket
-Farhan, dan sebaliknya.
+Azizul, dan sebaliknya.
 
 ### 3.4 Ticket wajib ada dan jelas
 

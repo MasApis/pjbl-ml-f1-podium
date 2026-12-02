@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-07 — Draf teori baseline dan metrik evaluasi
 
 | | |
 |---|---|
-| **Pemilik** | Farhan Dwi Saputra |
+| **Pemilik** | Azizul Rizki Mahadi |
 | **Prasyarat** | T-04 selesai |
 | **Estimasi** | 90 menit |
 

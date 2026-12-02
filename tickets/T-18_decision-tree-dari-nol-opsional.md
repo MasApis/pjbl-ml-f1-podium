@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-18 — Decision Tree dari nol (opsional)
 
 | | |
 |---|---|
-| **Pemilik** | Farhan Dwi Saputra |
+| **Pemilik** | Muhammad Al Fikri Akbar |
 | **Prasyarat** | T-12 selesai |
 | **Estimasi** | 3–4 jam |
 

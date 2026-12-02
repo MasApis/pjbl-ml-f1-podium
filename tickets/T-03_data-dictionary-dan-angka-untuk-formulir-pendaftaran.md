@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-03 — Data dictionary dan angka untuk formulir pendaftaran
 
 | | |
 |---|---|
-| **Pemilik** | Muhammad Al Fikri Akbar |
+| **Pemilik** | Azizul Rizki Mahadi |
 | **Prasyarat** | T-02 selesai |
 | **Estimasi** | 45 menit |
 

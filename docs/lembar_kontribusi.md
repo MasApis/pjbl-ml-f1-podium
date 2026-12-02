@@ -4,9 +4,9 @@
 
 | Nama anggota | Bagian yang dikerjakan | Persentase kontribusi (%) | Penilaian sejawat (1–5) |
 |---|---|---|---|
-| Abdul Hafidz | Koordinasi, pendaftaran, proposal, integrasi laporan, pustaka, pengumpulan, evaluasi model, analisis kesalahan, kesimpulan, slide | | |
-| Muhammad Al Fikri Akbar | Dataset, data dictionary, EDA, bab data & EDA, pra-pemrosesan, fitur, split, pipeline, metodologi, demo | | |
-| Farhan Dwi Saputra | Teori Decision Tree & baseline, modeling, tuning, feature importance, Decision Tree dari nol, review laporan | | |
+| Abdul Hafidz | Koordinasi, pendaftaran, proposal, bab pendahuluan, integrasi laporan, pustaka, review kode, Q&A, pengumpulan | | |
+| Muhammad Al Fikri Akbar | Teori Decision Tree, pra-pemrosesan, fitur, split, pipeline, modeling, tuning, feature importance, Decision Tree dari nol, metodologi, demo | | |
+| Azizul Rizki Mahadi | Dataset, data dictionary, EDA, teori baseline, evaluasi, analisis kesalahan, kesimpulan, bab data & hasil, review laporan, slide | | |
 
 Pernyataan: Data di atas kami isi dengan jujur dan dapat dipertanggungjawabkan.
 
@@ -14,4 +14,4 @@ Pernyataan: Data di atas kami isi dengan jujur dan dapat dipertanggungjawabkan.
 |---|---|
 | Abdul Hafidz | |
 | Muhammad Al Fikri Akbar | |
-| Farhan Dwi Saputra | |
+| Azizul Rizki Mahadi | |

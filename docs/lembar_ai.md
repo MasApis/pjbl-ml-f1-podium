@@ -13,7 +13,7 @@
 | Judul proyek | Prediksi Peluang Pembalap Naik Podium Formula 1 Berdasarkan Posisi Start dan Karakteristik Sirkuit dengan Decision Tree |
 | Ketua (nama, NIM) | Abdul Hafidz / `[NIM]` |
 | Anggota 2 | Muhammad Al Fikri Akbar / `[NIM]` |
-| Anggota 3 | Farhan Dwi Saputra / `[NIM]` |
+| Anggota 3 | Azizul Rizki Mahadi / `[NIM]` |
 
 ## B. Apakah Kelompok Menggunakan AI Generatif?
 
@@ -61,4 +61,4 @@ Tanjungpinang, ____________________ 20___
 |---|---|---|
 | Abdul Hafidz | | |
 | Muhammad Al Fikri Akbar | | |
-| Farhan Dwi Saputra | | |
+| Azizul Rizki Mahadi | | |

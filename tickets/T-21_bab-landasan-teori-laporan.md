@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-21 — Bab Landasan Teori laporan
 
 | | |
 |---|---|
-| **Pemilik** | Farhan Dwi Saputra |
+| **Pemilik** | Muhammad Al Fikri Akbar |
 | **Prasyarat** | T-06, T-07 selesai |
 | **Estimasi** | 90 menit |
 
