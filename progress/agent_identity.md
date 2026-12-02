@@ -8,3 +8,4 @@
 |---|---|---|---|---|
 | 2026-12-02 21:11 | Abdul Hafidz | OpenCode — DeepSeek V4.1 Flash Free | T-01 | 2026-12-02 21:13 |
 | 2026-12-02 21:43 | Azizul Rizki Mahadi | Copilot SDK in VS Code (model tidak ditampilkan di sesi) | T-02 | 2026-12-02 21:54 |
+| 2026-12-02 22:35 | Azizul Rizki Mahadi | Copilot SDK in VS Code (model tidak ditampilkan di sesi) | T-03 | 2026-12-02 22:45 |
