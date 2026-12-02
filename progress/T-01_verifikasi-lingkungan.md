@@ -5,9 +5,9 @@
 | Pemilik | Abdul Hafidz |
 | Agent/model | OpenCode — DeepSeek V4.1 Flash Free |
 | Tanggal mulai | 2026-12-02 21:11 |
-| Tanggal selesai | 2026-12-02 21:13 |
+| Tanggal selesai | 2026-12-02 21:22 |
 | Commit | `dbfa583` |
-| Status | `review` |
+| Status | `selesai` |
 
 ## Tujuan
 
@@ -33,6 +33,9 @@ rahasia yang berpotensi ikut ter-commit.
 7. Cek `.gitignore`: `git check-ignore -v .venv/bin/python data/raw/f1.csv
    models/model.joblib kaggle.json .env`
 8. Kunci versi: `.venv/bin/python -m pip freeze > requirements.txt`
+9. Bagikan repo ke 4 anggota lewat **git clone lokal** pada 2026-12-02 (Azizul Rizki
+   Mahadi, Muhammad Al Fikri Akbar, Farhan Dwi Saputra, Alfa Julyana). Keempatnya
+   menerima repo; belum mencoba `pip install` di mesin masing-masing.
 
 ## Output
 
@@ -53,13 +56,15 @@ rahasia yang berpotensi ikut ter-commit.
 | seaborn | 0.13.2 | output import |
 | Jupyter core | `jupyter_core` 5.9.1, `jupyterlab` 4.6.6, `notebook` 7.6.5, `nbconvert` 7.17.2, `nbclient` 0.11.0 | `jupyter --version` |
 | Paket terkunci di `requirements.txt` | 124 baris | `wc -l requirements.txt` |
+| Anggota penerima repo | 4 orang via git clone lokal (belum mencoba install) | laporan Abdul Hafidz |
 
 ## Keputusan yang ditanyakan ke manusia
 
 | Pertanyaan | Jawaban | Tanggal |
 |---|---|---|
 | Saya mewakili siapa? | Abdul Hafidz | 2026-12-02 |
-| Bagikan folder repo ke 4 anggota lewat media apa? | belum dijawab; langkah 4 ticket butuh manusia | — |
+| Bagikan folder repo ke 4 anggota lewat media apa? | git clone lokal; keempat anggota menerima, belum mencoba install | 2026-12-02 |
+| Tutup T-01 sekarang atau tunggu 4 anggota verifikasi install? | Tutup `selesai`; verifikasi dependensi di mesin anggota dicatat sebagai tindak lanjut | 2026-12-02 |
 
 ## Verifikasi
 
@@ -106,8 +111,9 @@ Uji eksekusi notebook (`nbclient`) menghasilkan `notebook-ok`. `git status --sho
 ## Kendala dan solusi
 
 - `.venv/` belum ada, dibuat ulang dengan `python3 -m venv .venv`.
-- Langkah 4 ticket (bagikan folder ke 4 anggota) tidak bisa dilakukan agent karena butuh
-  manusia dan media yang disepakati. Belum dijalankan; status ticket `review`.
+- Langkah 4 ticket dijalankan manusia (Abdul Hafidz) lewat git clone lokal. Agent tidak
+  bisa memverifikasi mesin anggota; keempat anggota baru menerima dan belum mencoba
+  install.
 - `qtconsole` tidak terpasang; tidak dibutuhkan untuk notebook dan tidak ada di
   `requirements.txt`.
 
@@ -119,5 +125,7 @@ Uji eksekusi notebook (`nbclient`) menghasilkan `notebook-ok`. `git status --sho
 
 ## Tindak lanjut
 
-- [ ] Ketua membagikan folder repo ke 4 anggota dan mencatat konfirmasi penerimaan.
-- [ ] Setelah semua anggota menerima repo, status ticket diubah menjadi `selesai`.
+- [x] Ketua membagikan folder repo ke 4 anggota (git clone lokal, 2026-12-02).
+- [ ] Keempat anggota menjalankan `pip install -r requirements.txt` dan melaporkan hasil
+  import `pandas, sklearn, matplotlib, seaborn` di mesinnya. Kalau ada yang gagal, buka
+  ticket perbaikan lingkungan.
