@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-09 — Notebook EDA dan catatan temuan
 
 | | |
 |---|---|
-| **Pemilik** | Azizul Rizki Mahadi |
+| **Pemilik** | Muhammad Al Fikri Akbar |
 | **Prasyarat** | T-02, T-03 selesai |
 | **Estimasi** | 3–4 jam |
 

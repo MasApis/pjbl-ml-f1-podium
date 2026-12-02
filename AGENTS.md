@@ -42,23 +42,19 @@ Agent yang melewati urutan ini dianggap belum siap bekerja dan **tidak boleh** m
 
 ---
 
-## 2. Siapa kami (5 orang, sudah final)
+## 2. Siapa kami (3 orang, sudah final)
 
 | Nama | Peran | Fokus utama |
 |---|---|---|
-| **Abdul Hafidz** | Ketua kelompok | Koordinasi dosen, pendaftaran, proposal, integrasi laporan, pustaka, Q&A, pengumpulan ZIP |
-| **Azizul Rizki Mahadi** | Data & EDA | Dataset, sumber/lisensi, data dictionary, notebook EDA, bab data & EDA |
-| **Muhammad Al Fikri Akbar** | Pra-pemrosesan & pipeline | `src/features.py`, split waktu, pipeline anti-leakage, model tersimpan, demo |
-| **Farhan Dwi Saputra** | Model & tuning | Notebook modeling, grid search, Decision Tree dari nol, feature importance |
-| **Alfa Julyana** | Evaluasi & analisis | Metrik uji, confusion matrix/ROC/PR, analisis kesalahan, kesimpulan, slide |
+| **Abdul Hafidz** | Ketua kelompok | Koordinasi dosen, pendaftaran, proposal, integrasi laporan, pustaka, Q&A, pengumpulan ZIP, evaluasi model, analisis kesalahan, kesimpulan, slide |
+| **Muhammad Al Fikri Akbar** | Data, pra-pemrosesan & pipeline | Dataset, sumber/lisensi, data dictionary, notebook EDA, bab data & EDA, `src/features.py`, split waktu, pipeline anti-leakage, model tersimpan, demo |
+| **Farhan Dwi Saputra** | Model, tuning & teori | Notebook modeling, grid search, Decision Tree dari nol, feature importance, teori Decision Tree dan baseline |
 
 Kepemilikan ticket per orang ada di `tickets/README.md` dan di header setiap file ticket.
 **Satu ticket hanya punya satu pemilik dan satu file.**
 
-Catatan: soal menyebut kelompok 3–4 orang. Kelompok ini berisi 5 orang; pastikan ke dosen
-apakah komposisi 5 orang diperbolehkan. Kalau tidak, gabungkan peran sesuai arahan dosen
-dan perbarui `tickets/README.md` + file ticket terkait (hanya manusia yang boleh mengubah
-tabel pemilik).
+Catatan: soal menyebut kelompok 3–4 orang, jadi komposisi 3 orang sudah sesuai. Perubahan
+komposisi (Alfa Julyana dan Azizul Rizki Mahadi keluar) dicatat di `progress/reassign.md`.
 
 ---
 
@@ -68,8 +64,8 @@ tabel pemilik).
 
 Pada pesan pertama setiap sesi, agent **wajib** bertanya:
 
-> "Saya mewakili siapa? Sebutkan salah satu dari: Abdul Hafidz, Azizul Rizki Mahadi,
-> Muhammad Al Fikri Akbar, Farhan Dwi Saputra, Alfa Julyana."
+> "Saya mewakili siapa? Sebutkan salah satu dari: Abdul Hafidz,
+> Muhammad Al Fikri Akbar, Farhan Dwi Saputra."
 
 Agent **tidak boleh** menebak, mengasumsikan "ketua", atau memakai nama dari sesi sebelumnya.
 
@@ -89,15 +85,15 @@ Agent hanya boleh mengerjakan ticket yang kolom **Pemilik**-nya sama persis deng
 yang dicatat. Verifikasi ini wajib ditulis di awal jawaban:
 
 ```
-Identitas: Azizul Rizki Mahadi
+Identitas: Muhammad Al Fikri Akbar
 Ticket: T-09
-Status izin: DIIZINKAN (pemilik T-09 = Azizul Rizki Mahadi)
+Status izin: DIIZINKAN (pemilik T-09 = Muhammad Al Fikri Akbar)
 ```
 
 Kalau bukan miliknya:
 
 ```
-Identitas: Azizul Rizki Mahadi
+Identitas: Muhammad Al Fikri Akbar
 Ticket: T-13
 Status izin: DITOLAK — T-13 milik Farhan Dwi Saputra.
 Saya tidak boleh mengerjakannya. Silakan minta Farhan (atau agent yang mewakilinya).

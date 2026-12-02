@@ -8,7 +8,7 @@
 | Nama kelompok / nomor | `[No]` |
 | Kelas | `[Kelas]` |
 | Ketua kelompok (nama, NIM) | Abdul Hafidz / `[NIM]` |
-| Anggota (nama, NIM) | Azizul Rizki Mahadi / `[NIM]`; Muhammad Al Fikri Akbar / `[NIM]`; Farhan Dwi Saputra / `[NIM]`; Alfa Julyana / `[NIM]` |
+| Anggota (nama, NIM) | Muhammad Al Fikri Akbar / `[NIM]`; Farhan Dwi Saputra / `[NIM]` |
 | Metode utama | Decision Tree |
 | Metode baseline | Logistic Regression + Dummy classifier |
 | Jenis tugas | Klasifikasi biner (podium / bukan podium) |

@@ -7,6 +7,7 @@
 |---|---|---|---|---|---|
 | 2026-12-02 | Verifikasi repositori dan lingkungan kerja (status awal, bukan konsultasi dosen) | Abdul Hafidz (dibantu AI) | Repo berjalan: `.venv` + `requirements.txt` terpasang, `jupyter` dan eksekusi notebook OK, `.gitignore` menutup `.venv`, `data/raw`, model biner, dan kredensial. | Bagikan folder repo ke 4 anggota lain (belum; butuh manusia). | [`progress/T-01_verifikasi-lingkungan.md`](../progress/T-01_verifikasi-lingkungan.md) |
 | 2026-12-02 | Distribusi repo ke anggota (bukan konsultasi dosen) | Abdul Hafidz | Repo dibagikan lewat git clone lokal; Azizul, Fikri, Farhan, dan Alfa menerima. Belum mencoba `pip install` di mesin masing-masing. | Anggota menjalankan `pip install -r requirements.txt` dan melaporkan hasilnya. | [`progress/T-01_verifikasi-lingkungan.md`](../progress/T-01_verifikasi-lingkungan.md) |
+| 2026-12-02 | Perubahan komposisi kelompok (bukan konsultasi dosen) | Abdul Hafidz | Kelompok menjadi 3 orang: Abdul Hafidz, Muhammad Al Fikri Akbar, Farhan Dwi Saputra. Alfa Julyana dan Azizul Rizki Mahadi tidak lagi termasuk. Keputusan ketua; persetujuan dosen belum diminta. | Konfirmasi ke dosen apakah perubahan komposisi perlu dilaporkan tertulis. | [`progress/reassign.md`](../progress/reassign.md) |
 
 ## Status bimbingan
 

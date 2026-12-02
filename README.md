@@ -10,7 +10,7 @@ Data: Formula 1 World Championship (1950–2020), era hybrid **2014–2020**.
 | Kelas | `[Kelas]` |
 | Nomor kelompok | `[No]` |
 | Ketua | Abdul Hafidz |
-| Anggota | Azizul Rizki Mahadi, Muhammad Al Fikri Akbar, Farhan Dwi Saputra, Alfa Julyana |
+| Anggota | Muhammad Al Fikri Akbar, Farhan Dwi Saputra |
 | Dosen | Marisha Pertiwi, S.Tr.Kom., M.Kom. |
 
 > `[Kelas]`, `[No]`, dan NIM diisi oleh manusia. Agent dilarang mengarang identitas.
@@ -124,36 +124,37 @@ Satu baris hanya boleh diubah oleh pemilik ticket-nya.
 |---|---|---|---|---|---|---|
 | T-00 | Starter proyek (prasyarat) | AI scaffolder | selesai | [doc](progress/T-00_starter.md) | `8ed874a` | 2026-12-02 |
 | T-01 | Verifikasi repo & lingkungan | Abdul Hafidz | selesai | [doc](progress/T-01_verifikasi-lingkungan.md) | `a1de402` | 2026-12-02 |
-| T-02 | Unduh dataset & sumber data | Azizul Rizki Mahadi | belum | — | — | — |
-| T-03 | Data dictionary & angka formulir | Azizul Rizki Mahadi | belum | — | — | — |
+| T-02 | Unduh dataset & sumber data | Muhammad Al Fikri Akbar | belum | — | — | — |
+| T-03 | Data dictionary & angka formulir | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-04 | Pendaftaran metode & dataset | Abdul Hafidz | belum | — | — | — |
 | T-05 | Rumusan masalah & metrik | Abdul Hafidz | belum | — | — | — |
 | T-06 | Teori Decision Tree | Farhan Dwi Saputra | belum | — | — | — |
-| T-07 | Teori baseline & metrik | Alfa Julyana | belum | — | — | — |
+| T-07 | Teori baseline & metrik | Farhan Dwi Saputra | belum | — | — | — |
 | T-08 | Rakit proposal & slide singkat | Abdul Hafidz | belum | — | — | — |
-| T-09 | Notebook EDA & temuan | Azizul Rizki Mahadi | belum | — | — | — |
+| T-09 | Notebook EDA & temuan | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-10 | Fitur riwayat & pra-pemrosesan | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-11 | Split waktu & pipeline | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-12 | Latih 3 model & CV awal | Farhan Dwi Saputra | belum | — | — | — |
 | T-13 | Tuning Decision Tree & LR | Farhan Dwi Saputra | belum | — | — | — |
-| T-14 | Evaluasi final data uji | Alfa Julyana | belum | — | — | — |
+| T-14 | Evaluasi final data uji | Abdul Hafidz | belum | — | — | — |
 | T-15 | Feature importance & pohon | Farhan Dwi Saputra | belum | — | — | — |
-| T-16 | Analisis kesalahan | Alfa Julyana | belum | — | — | — |
-| T-17 | Keterbatasan & kesimpulan | Alfa Julyana | belum | — | — | — |
+| T-16 | Analisis kesalahan | Abdul Hafidz | belum | — | — | — |
+| T-17 | Keterbatasan & kesimpulan | Abdul Hafidz | belum | — | — | — |
 | T-18 | Decision Tree dari nol (opsional) | Farhan Dwi Saputra | belum | — | — | — |
 | T-19 | Model tersimpan & demo (opsional) | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-20 | Bab Pendahuluan | Abdul Hafidz | belum | — | — | — |
 | T-21 | Bab Landasan Teori | Farhan Dwi Saputra | belum | — | — | — |
-| T-22 | Bab Data & EDA | Azizul Rizki Mahadi | belum | — | — | — |
+| T-22 | Bab Data & EDA | Muhammad Al Fikri Akbar | belum | — | — | — |
 | T-23 | Bab Metodologi | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-24 | Bab Hasil & Pembahasan | Alfa Julyana | belum | — | — | — |
+| T-24 | Bab Hasil & Pembahasan | Abdul Hafidz | belum | — | — | — |
 | T-25 | Pustaka APA & verifikasi | Abdul Hafidz | belum | — | — | — |
 | T-26 | Integrasi laporan & PDF | Abdul Hafidz | belum | — | — | — |
-| T-27 | Review silang laporan | Azizul Rizki Mahadi | belum | — | — | — |
+| T-27 | Review silang laporan | Farhan Dwi Saputra | belum | — | — | — |
 | T-28 | Review kode & reproduksibilitas | Abdul Hafidz | belum | — | — | — |
-| T-29 | Slide presentasi 10 menit | Alfa Julyana | belum | — | — | — |
+| T-29 | Slide presentasi 10 menit | Abdul Hafidz | belum | — | — | — |
 | T-30 | Latihan tanya jawab | Abdul Hafidz | belum | — | — | — |
 | T-31 | Paket ZIP & pengumpulan | Abdul Hafidz | belum | — | — | — |
+| T-32 | Penyesuaian komposisi kelompok | Abdul Hafidz | selesai | [doc](progress/T-32_penyesuaian-komposisi-kelompok.md) | — | 2026-12-02 |
 
 ## Catatan
 

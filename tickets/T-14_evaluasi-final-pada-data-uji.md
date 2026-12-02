@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-14 — Evaluasi final pada data uji
 
 | | |
 |---|---|
-| **Pemilik** | Alfa Julyana |
+| **Pemilik** | Abdul Hafidz |
 | **Prasyarat** | T-13 selesai |
 | **Estimasi** | 2–3 jam |
 

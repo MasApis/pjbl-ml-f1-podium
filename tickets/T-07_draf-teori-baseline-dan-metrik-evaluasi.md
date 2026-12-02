@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-07 — Draf teori baseline dan metrik evaluasi
 
 | | |
 |---|---|
-| **Pemilik** | Alfa Julyana |
+| **Pemilik** | Farhan Dwi Saputra |
 | **Prasyarat** | T-04 selesai |
 | **Estimasi** | 90 menit |
 

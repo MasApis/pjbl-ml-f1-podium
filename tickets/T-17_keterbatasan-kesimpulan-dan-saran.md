@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-17 — Keterbatasan, kesimpulan, dan saran
 
 | | |
 |---|---|
-| **Pemilik** | Alfa Julyana |
+| **Pemilik** | Abdul Hafidz |
 | **Prasyarat** | T-14, T-15, T-16 selesai |
 | **Estimasi** | 90 menit |
 

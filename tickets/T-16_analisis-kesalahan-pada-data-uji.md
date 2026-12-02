@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-16 — Analisis kesalahan pada data uji
 
 | | |
 |---|---|
-| **Pemilik** | Alfa Julyana |
+| **Pemilik** | Abdul Hafidz |
 | **Prasyarat** | T-14 selesai |
 | **Estimasi** | 2–3 jam |
 
