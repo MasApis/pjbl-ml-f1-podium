@@ -22,8 +22,8 @@ atau merupakan sumber target.
 
 | Isian | Nilai |
 |---|---|
-| Jumlah baris setelah merge + filter 2014–2020 | `[isi dari scripts/cek_dataset.py]` |
+| Jumlah baris setelah merge + filter 2014–2020 | 2827 |
 | Jumlah fitur input | 5 |
-| Proporsi kelas podium | `[isi]` |
-| Nilai kosong pada fitur | `[isi dari T-10]` |
+| Proporsi kelas podium | 0.1464 (414 dari 2827 baris; kelas bukan podium 0.8536 / 2413 baris) |
+| Nilai kosong pada fitur | Belum dihitung pada T-03; diperiksa pada T-10 |
 | Penanganan nilai kosong | imputasi median di dalam Pipeline (data latih saja) |
