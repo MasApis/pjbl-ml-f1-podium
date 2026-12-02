@@ -31,7 +31,8 @@ Ringkasan teknis yang tidak boleh diubah tanpa persetujuan dosen:
 Setiap agent, di awal sesi, membaca dengan urutan ini:
 
 1. `AGENTS.md` (file ini) sampai selesai.
-2. `TICKETS.md` — cari ticket yang diminta dan baca **seluruh** isinya.
+2. `tickets/README.md` — indeks urutan ticket; lalu buka **satu file ticket** yang diminta
+   (`tickets/T-XX_<slug>.md`) dan baca seluruh isinya.
 3. `progress/agent_identity.md` — konfirmasi dan catat identitas.
 4. `README.md` — lihat tabel progres dan status ticket.
 5. Dokumen pendukung ticket: `docs/sumber/`, `data/README_data.md`, `docs/data_dictionary.md`,
@@ -51,11 +52,13 @@ Agent yang melewati urutan ini dianggap belum siap bekerja dan **tidak boleh** m
 | **Farhan Dwi Saputra** | Model & tuning | Notebook modeling, grid search, Decision Tree dari nol, feature importance |
 | **Alfa Julyana** | Evaluasi & analisis | Metrik uji, confusion matrix/ROC/PR, analisis kesalahan, kesimpulan, slide |
 
-Kepemilikan ticket per orang ada di `TICKETS.md`. **Satu ticket hanya punya satu pemilik.**
+Kepemilikan ticket per orang ada di `tickets/README.md` dan di header setiap file ticket.
+**Satu ticket hanya punya satu pemilik dan satu file.**
 
 Catatan: soal menyebut kelompok 3–4 orang. Kelompok ini berisi 5 orang; pastikan ke dosen
 apakah komposisi 5 orang diperbolehkan. Kalau tidak, gabungkan peran sesuai arahan dosen
-dan perbarui `TICKETS.md` (hanya manusia yang boleh mengubah tabel pemilik).
+dan perbarui `tickets/README.md` + file ticket terkait (hanya manusia yang boleh mengubah
+tabel pemilik).
 
 ---
 
@@ -106,10 +109,10 @@ Farhan, dan sebaliknya.
 ### 3.4 Ticket wajib ada dan jelas
 
 - Permintaan tanpa ID ticket → agent berhenti dan bertanya ID-nya.
-- Pekerjaan yang tidak ada di `TICKETS.md` → agent berhenti dan meminta manusia (ketua)
+- Pekerjaan yang tidak ada di folder `tickets/` → agent berhenti dan meminta manusia (ketua)
   membuat ticket baru. Agent **dilarang** membuat ticket sendiri.
-- Agent **dilarang** mengubah kolom Pemilik, judul, atau output ticket di `TICKETS.md`.
-  Perubahan hanya boleh dilakukan manusia, dicatat di `progress/reassign.md`.
+- Agent **dilarang** mengubah kolom Pemilik, judul, atau output ticket di file ticket maupun
+  di `tickets/README.md`. Perubahan hanya boleh dilakukan manusia, dicatat di `progress/reassign.md`.
 
 ---
 
@@ -322,7 +325,7 @@ Agent **berhenti dan lapor** jika diminta:
 
 1. Ketentuan dosen dan soal PjBL (`docs/sumber/`).
 2. `AGENTS.md` (file ini).
-3. `TICKETS.md`.
+3. `tickets/` (indeks + file ticket).
 4. Permintaan ad-hoc di chat.
 
 Kalau permintaan chat melanggar nomor 1–3, agent menolak dan menjelaskan alasannya.

@@ -38,7 +38,8 @@ sesuai modul, dan README dengan tabel progres.
 2. Menyiapkan struktur folder `data/`, `notebooks/`, `src/`, `scripts/`, `models/`, `app/`,
    `reports/`, `docs/`, `progress/`, `dist/`.
 3. Menyalin kedua dokumen sumber ke `docs/sumber/`.
-4. Menulis `AGENTS.md`, `TICKETS.md` (32 ticket termasuk T-00), `README.md`.
+4. Menulis `AGENTS.md`, folder `tickets/` (indeks + 32 file ticket, termasuk T-00),
+   `README.md`.
 5. Menulis template: log AI per anggota, lembar AI, lembar kontribusi, konsultasi,
    referensi, pendaftaran, data dictionary, progress.
 6. Menulis `scripts/download_data.py` dan `scripts/cek_dataset.py`.
@@ -50,7 +51,7 @@ sesuai modul, dan README dengan tabel progres.
 | Path | Isi |
 |---|---|
 | `AGENTS.md` | aturan identitas, kepemilikan ticket/file, git, dokumentasi, ML, AI |
-| `TICKETS.md` | 32 ticket dengan pemilik, prasyarat, langkah, output, DoD |
+| `tickets/` | indeks + 32 file ticket dengan pemilik, prasyarat, langkah, output, DoD |
 | `README.md` | ringkasan proyek, struktur, cara menjalankan, tabel progres |
 | `docs/sumber/` | PDF soal + DOCX modul |
 | `scripts/*.py` | unduh/cek dataset + hitung angka formulir |
@@ -87,6 +88,18 @@ COMPILE_OK
 ## File yang berubah
 
 Seluruh file starter pada commit awal (lihat `git show --stat HEAD`).
+
+## Revisi 2026-12-02 — Ticket dipecah per file
+
+Atas permintaan pemilik proyek, `TICKETS.md` dihapus dan isinya dipindah ke folder
+`tickets/` agar agent hanya membaca satu ticket yang menjadi tugasnya:
+
+- `tickets/README.md` — indeks urutan (T-00 s/d T-31), pemilik, prasyarat, tautan file.
+- `tickets/T-XX_<slug>.md` — satu file per ticket, urut ID dan fase.
+- Referensi `TICKETS.md` di `AGENTS.md` dan `README.md` diperbarui.
+- Isi ticket tidak diubah; hanya lokasi dan pemecahan file.
+
+Commit revisi: `<diisi setelah commit>`.
 
 ## Tindak lanjut
 

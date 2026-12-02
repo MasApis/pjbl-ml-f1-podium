@@ -18,7 +18,8 @@ Data: Formula 1 World Championship (1950–2020), era hybrid **2014–2020**.
 ## Baca dulu sebelum bekerja
 
 1. [`AGENTS.md`](AGENTS.md) — aturan kerja wajib untuk semua AI agent.
-2. [`TICKETS.md`](TICKETS.md) — daftar ticket, pemilik, output, dan Definition of Done.
+2. [`tickets/README.md`](tickets/README.md) — indeks ticket berurutan; satu ticket = satu
+   file di folder [`tickets/`](tickets/).
 3. [`progress/agent_identity.md`](progress/agent_identity.md) — catat identitas sesi.
 4. Tabel **Status progres** di bawah — cek prasyarat ticket.
 
@@ -42,7 +43,9 @@ bahasa Indonesia.
 ```
 pjbl-ml-f1-podium/
 ├── AGENTS.md                  # aturan kerja AI agent
-├── TICKETS.md                 # daftar pekerjaan + pemilik
+├── tickets/                   # satu file per ticket, urut T-00 .. T-31
+│   ├── README.md              # indeks urutan + pemilik + prasyarat
+│   └── T-XX_<slug>.md         # isi lengkap satu ticket
 ├── README.md                  # file ini + tabel progres
 ├── requirements.txt
 ├── data/
