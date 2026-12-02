@@ -99,7 +99,7 @@ Atas permintaan pemilik proyek, `TICKETS.md` dihapus dan isinya dipindah ke fold
 - Referensi `TICKETS.md` di `AGENTS.md` dan `README.md` diperbarui.
 - Isi ticket tidak diubah; hanya lokasi dan pemecahan file.
 
-Commit revisi: `<diisi setelah commit>`.
+Commit revisi: `bdc6ce0`.
 
 ## Tindak lanjut
 
