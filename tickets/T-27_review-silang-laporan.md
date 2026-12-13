@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-27 — Review silang laporan
 
 | | |
 |---|---|
-| **Pemilik** | Abdul Hafidz |
+| **Pemilik** | Farhan Dwi Saputra |
 | **Prasyarat** | T-26 selesai |
 | **Estimasi** | 2 jam |
 

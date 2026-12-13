@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-28 — Review silang kode dan reproduksibilitas
 
 | | |
 |---|---|
-| **Pemilik** | Abdul Hafidz |
+| **Pemilik** | Azizul Rizki Mahadi |
 | **Prasyarat** | T-19 (jika dikerjakan), T-14 selesai |
 | **Estimasi** | 2 jam |
 

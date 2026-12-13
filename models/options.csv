@@ -1,0 +1,396 @@
+constructor,circuitId,circuit,country
+Alfa Romeo,1,Albert Park Grand Prix Circuit,Australia
+Alfa Romeo,21,Autodromo Enzo e Dino Ferrari,Italy
+Alfa Romeo,76,Autodromo Internazionale del Mugello,Italy
+Alfa Romeo,14,Autodromo Nazionale di Monza,Italy
+Alfa Romeo,32,Autódromo Hermanos Rodríguez,Mexico
+Alfa Romeo,75,Autódromo Internacional do Algarve,Portugal
+Alfa Romeo,18,Autódromo José Carlos Pace,Brazil
+Alfa Romeo,3,Bahrain International Circuit,Bahrain
+Alfa Romeo,73,Baku City Circuit,Azerbaijan
+Alfa Romeo,7,Circuit Gilles Villeneuve,Canada
+Alfa Romeo,34,Circuit Paul Ricard,France
+Alfa Romeo,4,Circuit de Barcelona-Catalunya,Spain
+Alfa Romeo,6,Circuit de Monaco,Monaco
+Alfa Romeo,13,Circuit de Spa-Francorchamps,Belgium
+Alfa Romeo,69,Circuit of the Americas,USA
+Alfa Romeo,10,Hockenheimring,Germany
+Alfa Romeo,11,Hungaroring,Hungary
+Alfa Romeo,5,Istanbul Park,Turkey
+Alfa Romeo,15,Marina Bay Street Circuit,Singapore
+Alfa Romeo,20,Nürburgring,Germany
+Alfa Romeo,70,Red Bull Ring,Austria
+Alfa Romeo,17,Shanghai International Circuit,China
+Alfa Romeo,9,Silverstone Circuit,UK
+Alfa Romeo,71,Sochi Autodrom,Russia
+Alfa Romeo,22,Suzuka Circuit,Japan
+Alfa Romeo,24,Yas Marina Circuit,UAE
+AlphaTauri,21,Autodromo Enzo e Dino Ferrari,Italy
+AlphaTauri,76,Autodromo Internazionale del Mugello,Italy
+AlphaTauri,14,Autodromo Nazionale di Monza,Italy
+AlphaTauri,75,Autódromo Internacional do Algarve,Portugal
+AlphaTauri,3,Bahrain International Circuit,Bahrain
+AlphaTauri,4,Circuit de Barcelona-Catalunya,Spain
+AlphaTauri,13,Circuit de Spa-Francorchamps,Belgium
+AlphaTauri,11,Hungaroring,Hungary
+AlphaTauri,5,Istanbul Park,Turkey
+AlphaTauri,20,Nürburgring,Germany
+AlphaTauri,70,Red Bull Ring,Austria
+AlphaTauri,9,Silverstone Circuit,UK
+AlphaTauri,71,Sochi Autodrom,Russia
+AlphaTauri,24,Yas Marina Circuit,UAE
+Caterham,1,Albert Park Grand Prix Circuit,Australia
+Caterham,14,Autodromo Nazionale di Monza,Italy
+Caterham,3,Bahrain International Circuit,Bahrain
+Caterham,7,Circuit Gilles Villeneuve,Canada
+Caterham,4,Circuit de Barcelona-Catalunya,Spain
+Caterham,6,Circuit de Monaco,Monaco
+Caterham,13,Circuit de Spa-Francorchamps,Belgium
+Caterham,10,Hockenheimring,Germany
+Caterham,11,Hungaroring,Hungary
+Caterham,15,Marina Bay Street Circuit,Singapore
+Caterham,70,Red Bull Ring,Austria
+Caterham,2,Sepang International Circuit,Malaysia
+Caterham,17,Shanghai International Circuit,China
+Caterham,9,Silverstone Circuit,UK
+Caterham,71,Sochi Autodrom,Russia
+Caterham,22,Suzuka Circuit,Japan
+Caterham,24,Yas Marina Circuit,UAE
+Ferrari,1,Albert Park Grand Prix Circuit,Australia
+Ferrari,21,Autodromo Enzo e Dino Ferrari,Italy
+Ferrari,76,Autodromo Internazionale del Mugello,Italy
+Ferrari,14,Autodromo Nazionale di Monza,Italy
+Ferrari,32,Autódromo Hermanos Rodríguez,Mexico
+Ferrari,75,Autódromo Internacional do Algarve,Portugal
+Ferrari,18,Autódromo José Carlos Pace,Brazil
+Ferrari,3,Bahrain International Circuit,Bahrain
+Ferrari,73,Baku City Circuit,Azerbaijan
+Ferrari,7,Circuit Gilles Villeneuve,Canada
+Ferrari,34,Circuit Paul Ricard,France
+Ferrari,4,Circuit de Barcelona-Catalunya,Spain
+Ferrari,6,Circuit de Monaco,Monaco
+Ferrari,13,Circuit de Spa-Francorchamps,Belgium
+Ferrari,69,Circuit of the Americas,USA
+Ferrari,10,Hockenheimring,Germany
+Ferrari,11,Hungaroring,Hungary
+Ferrari,5,Istanbul Park,Turkey
+Ferrari,15,Marina Bay Street Circuit,Singapore
+Ferrari,20,Nürburgring,Germany
+Ferrari,70,Red Bull Ring,Austria
+Ferrari,2,Sepang International Circuit,Malaysia
+Ferrari,17,Shanghai International Circuit,China
+Ferrari,9,Silverstone Circuit,UK
+Ferrari,71,Sochi Autodrom,Russia
+Ferrari,22,Suzuka Circuit,Japan
+Ferrari,24,Yas Marina Circuit,UAE
+Force India,1,Albert Park Grand Prix Circuit,Australia
+Force India,14,Autodromo Nazionale di Monza,Italy
+Force India,32,Autódromo Hermanos Rodríguez,Mexico
+Force India,18,Autódromo José Carlos Pace,Brazil
+Force India,3,Bahrain International Circuit,Bahrain
+Force India,73,Baku City Circuit,Azerbaijan
+Force India,7,Circuit Gilles Villeneuve,Canada
+Force India,34,Circuit Paul Ricard,France
+Force India,4,Circuit de Barcelona-Catalunya,Spain
+Force India,6,Circuit de Monaco,Monaco
+Force India,13,Circuit de Spa-Francorchamps,Belgium
+Force India,69,Circuit of the Americas,USA
+Force India,10,Hockenheimring,Germany
+Force India,11,Hungaroring,Hungary
+Force India,15,Marina Bay Street Circuit,Singapore
+Force India,70,Red Bull Ring,Austria
+Force India,2,Sepang International Circuit,Malaysia
+Force India,17,Shanghai International Circuit,China
+Force India,9,Silverstone Circuit,UK
+Force India,71,Sochi Autodrom,Russia
+Force India,22,Suzuka Circuit,Japan
+Force India,24,Yas Marina Circuit,UAE
+Haas F1 Team,1,Albert Park Grand Prix Circuit,Australia
+Haas F1 Team,21,Autodromo Enzo e Dino Ferrari,Italy
+Haas F1 Team,76,Autodromo Internazionale del Mugello,Italy
+Haas F1 Team,14,Autodromo Nazionale di Monza,Italy
+Haas F1 Team,32,Autódromo Hermanos Rodríguez,Mexico
+Haas F1 Team,75,Autódromo Internacional do Algarve,Portugal
+Haas F1 Team,18,Autódromo José Carlos Pace,Brazil
+Haas F1 Team,3,Bahrain International Circuit,Bahrain
+Haas F1 Team,73,Baku City Circuit,Azerbaijan
+Haas F1 Team,7,Circuit Gilles Villeneuve,Canada
+Haas F1 Team,34,Circuit Paul Ricard,France
+Haas F1 Team,4,Circuit de Barcelona-Catalunya,Spain
+Haas F1 Team,6,Circuit de Monaco,Monaco
+Haas F1 Team,13,Circuit de Spa-Francorchamps,Belgium
+Haas F1 Team,69,Circuit of the Americas,USA
+Haas F1 Team,10,Hockenheimring,Germany
+Haas F1 Team,11,Hungaroring,Hungary
+Haas F1 Team,5,Istanbul Park,Turkey
+Haas F1 Team,15,Marina Bay Street Circuit,Singapore
+Haas F1 Team,20,Nürburgring,Germany
+Haas F1 Team,70,Red Bull Ring,Austria
+Haas F1 Team,2,Sepang International Circuit,Malaysia
+Haas F1 Team,17,Shanghai International Circuit,China
+Haas F1 Team,9,Silverstone Circuit,UK
+Haas F1 Team,71,Sochi Autodrom,Russia
+Haas F1 Team,22,Suzuka Circuit,Japan
+Haas F1 Team,24,Yas Marina Circuit,UAE
+Lotus F1,1,Albert Park Grand Prix Circuit,Australia
+Lotus F1,14,Autodromo Nazionale di Monza,Italy
+Lotus F1,32,Autódromo Hermanos Rodríguez,Mexico
+Lotus F1,18,Autódromo José Carlos Pace,Brazil
+Lotus F1,3,Bahrain International Circuit,Bahrain
+Lotus F1,7,Circuit Gilles Villeneuve,Canada
+Lotus F1,4,Circuit de Barcelona-Catalunya,Spain
+Lotus F1,6,Circuit de Monaco,Monaco
+Lotus F1,13,Circuit de Spa-Francorchamps,Belgium
+Lotus F1,69,Circuit of the Americas,USA
+Lotus F1,10,Hockenheimring,Germany
+Lotus F1,11,Hungaroring,Hungary
+Lotus F1,15,Marina Bay Street Circuit,Singapore
+Lotus F1,70,Red Bull Ring,Austria
+Lotus F1,2,Sepang International Circuit,Malaysia
+Lotus F1,17,Shanghai International Circuit,China
+Lotus F1,9,Silverstone Circuit,UK
+Lotus F1,71,Sochi Autodrom,Russia
+Lotus F1,22,Suzuka Circuit,Japan
+Lotus F1,24,Yas Marina Circuit,UAE
+Manor Marussia,1,Albert Park Grand Prix Circuit,Australia
+Manor Marussia,14,Autodromo Nazionale di Monza,Italy
+Manor Marussia,32,Autódromo Hermanos Rodríguez,Mexico
+Manor Marussia,18,Autódromo José Carlos Pace,Brazil
+Manor Marussia,3,Bahrain International Circuit,Bahrain
+Manor Marussia,73,Baku City Circuit,Azerbaijan
+Manor Marussia,7,Circuit Gilles Villeneuve,Canada
+Manor Marussia,4,Circuit de Barcelona-Catalunya,Spain
+Manor Marussia,6,Circuit de Monaco,Monaco
+Manor Marussia,13,Circuit de Spa-Francorchamps,Belgium
+Manor Marussia,69,Circuit of the Americas,USA
+Manor Marussia,10,Hockenheimring,Germany
+Manor Marussia,11,Hungaroring,Hungary
+Manor Marussia,15,Marina Bay Street Circuit,Singapore
+Manor Marussia,70,Red Bull Ring,Austria
+Manor Marussia,2,Sepang International Circuit,Malaysia
+Manor Marussia,17,Shanghai International Circuit,China
+Manor Marussia,9,Silverstone Circuit,UK
+Manor Marussia,71,Sochi Autodrom,Russia
+Manor Marussia,22,Suzuka Circuit,Japan
+Manor Marussia,24,Yas Marina Circuit,UAE
+Marussia,1,Albert Park Grand Prix Circuit,Australia
+Marussia,14,Autodromo Nazionale di Monza,Italy
+Marussia,3,Bahrain International Circuit,Bahrain
+Marussia,7,Circuit Gilles Villeneuve,Canada
+Marussia,4,Circuit de Barcelona-Catalunya,Spain
+Marussia,6,Circuit de Monaco,Monaco
+Marussia,13,Circuit de Spa-Francorchamps,Belgium
+Marussia,10,Hockenheimring,Germany
+Marussia,11,Hungaroring,Hungary
+Marussia,15,Marina Bay Street Circuit,Singapore
+Marussia,70,Red Bull Ring,Austria
+Marussia,2,Sepang International Circuit,Malaysia
+Marussia,17,Shanghai International Circuit,China
+Marussia,9,Silverstone Circuit,UK
+Marussia,71,Sochi Autodrom,Russia
+Marussia,22,Suzuka Circuit,Japan
+McLaren,1,Albert Park Grand Prix Circuit,Australia
+McLaren,21,Autodromo Enzo e Dino Ferrari,Italy
+McLaren,76,Autodromo Internazionale del Mugello,Italy
+McLaren,14,Autodromo Nazionale di Monza,Italy
+McLaren,32,Autódromo Hermanos Rodríguez,Mexico
+McLaren,75,Autódromo Internacional do Algarve,Portugal
+McLaren,18,Autódromo José Carlos Pace,Brazil
+McLaren,3,Bahrain International Circuit,Bahrain
+McLaren,73,Baku City Circuit,Azerbaijan
+McLaren,7,Circuit Gilles Villeneuve,Canada
+McLaren,34,Circuit Paul Ricard,France
+McLaren,4,Circuit de Barcelona-Catalunya,Spain
+McLaren,6,Circuit de Monaco,Monaco
+McLaren,13,Circuit de Spa-Francorchamps,Belgium
+McLaren,69,Circuit of the Americas,USA
+McLaren,10,Hockenheimring,Germany
+McLaren,11,Hungaroring,Hungary
+McLaren,5,Istanbul Park,Turkey
+McLaren,15,Marina Bay Street Circuit,Singapore
+McLaren,20,Nürburgring,Germany
+McLaren,70,Red Bull Ring,Austria
+McLaren,2,Sepang International Circuit,Malaysia
+McLaren,17,Shanghai International Circuit,China
+McLaren,9,Silverstone Circuit,UK
+McLaren,71,Sochi Autodrom,Russia
+McLaren,22,Suzuka Circuit,Japan
+McLaren,24,Yas Marina Circuit,UAE
+Mercedes,1,Albert Park Grand Prix Circuit,Australia
+Mercedes,21,Autodromo Enzo e Dino Ferrari,Italy
+Mercedes,76,Autodromo Internazionale del Mugello,Italy
+Mercedes,14,Autodromo Nazionale di Monza,Italy
+Mercedes,32,Autódromo Hermanos Rodríguez,Mexico
+Mercedes,75,Autódromo Internacional do Algarve,Portugal
+Mercedes,18,Autódromo José Carlos Pace,Brazil
+Mercedes,3,Bahrain International Circuit,Bahrain
+Mercedes,73,Baku City Circuit,Azerbaijan
+Mercedes,7,Circuit Gilles Villeneuve,Canada
+Mercedes,34,Circuit Paul Ricard,France
+Mercedes,4,Circuit de Barcelona-Catalunya,Spain
+Mercedes,6,Circuit de Monaco,Monaco
+Mercedes,13,Circuit de Spa-Francorchamps,Belgium
+Mercedes,69,Circuit of the Americas,USA
+Mercedes,10,Hockenheimring,Germany
+Mercedes,11,Hungaroring,Hungary
+Mercedes,5,Istanbul Park,Turkey
+Mercedes,15,Marina Bay Street Circuit,Singapore
+Mercedes,20,Nürburgring,Germany
+Mercedes,70,Red Bull Ring,Austria
+Mercedes,2,Sepang International Circuit,Malaysia
+Mercedes,17,Shanghai International Circuit,China
+Mercedes,9,Silverstone Circuit,UK
+Mercedes,71,Sochi Autodrom,Russia
+Mercedes,22,Suzuka Circuit,Japan
+Mercedes,24,Yas Marina Circuit,UAE
+Racing Point,1,Albert Park Grand Prix Circuit,Australia
+Racing Point,21,Autodromo Enzo e Dino Ferrari,Italy
+Racing Point,76,Autodromo Internazionale del Mugello,Italy
+Racing Point,14,Autodromo Nazionale di Monza,Italy
+Racing Point,32,Autódromo Hermanos Rodríguez,Mexico
+Racing Point,75,Autódromo Internacional do Algarve,Portugal
+Racing Point,18,Autódromo José Carlos Pace,Brazil
+Racing Point,3,Bahrain International Circuit,Bahrain
+Racing Point,73,Baku City Circuit,Azerbaijan
+Racing Point,7,Circuit Gilles Villeneuve,Canada
+Racing Point,34,Circuit Paul Ricard,France
+Racing Point,4,Circuit de Barcelona-Catalunya,Spain
+Racing Point,6,Circuit de Monaco,Monaco
+Racing Point,13,Circuit de Spa-Francorchamps,Belgium
+Racing Point,69,Circuit of the Americas,USA
+Racing Point,10,Hockenheimring,Germany
+Racing Point,11,Hungaroring,Hungary
+Racing Point,5,Istanbul Park,Turkey
+Racing Point,15,Marina Bay Street Circuit,Singapore
+Racing Point,20,Nürburgring,Germany
+Racing Point,70,Red Bull Ring,Austria
+Racing Point,17,Shanghai International Circuit,China
+Racing Point,9,Silverstone Circuit,UK
+Racing Point,71,Sochi Autodrom,Russia
+Racing Point,22,Suzuka Circuit,Japan
+Racing Point,24,Yas Marina Circuit,UAE
+Red Bull,1,Albert Park Grand Prix Circuit,Australia
+Red Bull,21,Autodromo Enzo e Dino Ferrari,Italy
+Red Bull,76,Autodromo Internazionale del Mugello,Italy
+Red Bull,14,Autodromo Nazionale di Monza,Italy
+Red Bull,32,Autódromo Hermanos Rodríguez,Mexico
+Red Bull,75,Autódromo Internacional do Algarve,Portugal
+Red Bull,18,Autódromo José Carlos Pace,Brazil
+Red Bull,3,Bahrain International Circuit,Bahrain
+Red Bull,73,Baku City Circuit,Azerbaijan
+Red Bull,7,Circuit Gilles Villeneuve,Canada
+Red Bull,34,Circuit Paul Ricard,France
+Red Bull,4,Circuit de Barcelona-Catalunya,Spain
+Red Bull,6,Circuit de Monaco,Monaco
+Red Bull,13,Circuit de Spa-Francorchamps,Belgium
+Red Bull,69,Circuit of the Americas,USA
+Red Bull,10,Hockenheimring,Germany
+Red Bull,11,Hungaroring,Hungary
+Red Bull,5,Istanbul Park,Turkey
+Red Bull,15,Marina Bay Street Circuit,Singapore
+Red Bull,20,Nürburgring,Germany
+Red Bull,70,Red Bull Ring,Austria
+Red Bull,2,Sepang International Circuit,Malaysia
+Red Bull,17,Shanghai International Circuit,China
+Red Bull,9,Silverstone Circuit,UK
+Red Bull,71,Sochi Autodrom,Russia
+Red Bull,22,Suzuka Circuit,Japan
+Red Bull,24,Yas Marina Circuit,UAE
+Renault,1,Albert Park Grand Prix Circuit,Australia
+Renault,21,Autodromo Enzo e Dino Ferrari,Italy
+Renault,76,Autodromo Internazionale del Mugello,Italy
+Renault,14,Autodromo Nazionale di Monza,Italy
+Renault,32,Autódromo Hermanos Rodríguez,Mexico
+Renault,75,Autódromo Internacional do Algarve,Portugal
+Renault,18,Autódromo José Carlos Pace,Brazil
+Renault,3,Bahrain International Circuit,Bahrain
+Renault,73,Baku City Circuit,Azerbaijan
+Renault,7,Circuit Gilles Villeneuve,Canada
+Renault,34,Circuit Paul Ricard,France
+Renault,4,Circuit de Barcelona-Catalunya,Spain
+Renault,6,Circuit de Monaco,Monaco
+Renault,13,Circuit de Spa-Francorchamps,Belgium
+Renault,69,Circuit of the Americas,USA
+Renault,10,Hockenheimring,Germany
+Renault,11,Hungaroring,Hungary
+Renault,5,Istanbul Park,Turkey
+Renault,15,Marina Bay Street Circuit,Singapore
+Renault,20,Nürburgring,Germany
+Renault,70,Red Bull Ring,Austria
+Renault,2,Sepang International Circuit,Malaysia
+Renault,17,Shanghai International Circuit,China
+Renault,9,Silverstone Circuit,UK
+Renault,71,Sochi Autodrom,Russia
+Renault,22,Suzuka Circuit,Japan
+Renault,24,Yas Marina Circuit,UAE
+Sauber,1,Albert Park Grand Prix Circuit,Australia
+Sauber,14,Autodromo Nazionale di Monza,Italy
+Sauber,32,Autódromo Hermanos Rodríguez,Mexico
+Sauber,18,Autódromo José Carlos Pace,Brazil
+Sauber,3,Bahrain International Circuit,Bahrain
+Sauber,73,Baku City Circuit,Azerbaijan
+Sauber,7,Circuit Gilles Villeneuve,Canada
+Sauber,34,Circuit Paul Ricard,France
+Sauber,4,Circuit de Barcelona-Catalunya,Spain
+Sauber,6,Circuit de Monaco,Monaco
+Sauber,13,Circuit de Spa-Francorchamps,Belgium
+Sauber,69,Circuit of the Americas,USA
+Sauber,10,Hockenheimring,Germany
+Sauber,11,Hungaroring,Hungary
+Sauber,15,Marina Bay Street Circuit,Singapore
+Sauber,70,Red Bull Ring,Austria
+Sauber,2,Sepang International Circuit,Malaysia
+Sauber,17,Shanghai International Circuit,China
+Sauber,9,Silverstone Circuit,UK
+Sauber,71,Sochi Autodrom,Russia
+Sauber,22,Suzuka Circuit,Japan
+Sauber,24,Yas Marina Circuit,UAE
+Toro Rosso,1,Albert Park Grand Prix Circuit,Australia
+Toro Rosso,14,Autodromo Nazionale di Monza,Italy
+Toro Rosso,32,Autódromo Hermanos Rodríguez,Mexico
+Toro Rosso,18,Autódromo José Carlos Pace,Brazil
+Toro Rosso,3,Bahrain International Circuit,Bahrain
+Toro Rosso,73,Baku City Circuit,Azerbaijan
+Toro Rosso,7,Circuit Gilles Villeneuve,Canada
+Toro Rosso,34,Circuit Paul Ricard,France
+Toro Rosso,4,Circuit de Barcelona-Catalunya,Spain
+Toro Rosso,6,Circuit de Monaco,Monaco
+Toro Rosso,13,Circuit de Spa-Francorchamps,Belgium
+Toro Rosso,69,Circuit of the Americas,USA
+Toro Rosso,10,Hockenheimring,Germany
+Toro Rosso,11,Hungaroring,Hungary
+Toro Rosso,15,Marina Bay Street Circuit,Singapore
+Toro Rosso,70,Red Bull Ring,Austria
+Toro Rosso,2,Sepang International Circuit,Malaysia
+Toro Rosso,17,Shanghai International Circuit,China
+Toro Rosso,9,Silverstone Circuit,UK
+Toro Rosso,71,Sochi Autodrom,Russia
+Toro Rosso,22,Suzuka Circuit,Japan
+Toro Rosso,24,Yas Marina Circuit,UAE
+Williams,1,Albert Park Grand Prix Circuit,Australia
+Williams,21,Autodromo Enzo e Dino Ferrari,Italy
+Williams,76,Autodromo Internazionale del Mugello,Italy
+Williams,14,Autodromo Nazionale di Monza,Italy
+Williams,32,Autódromo Hermanos Rodríguez,Mexico
+Williams,75,Autódromo Internacional do Algarve,Portugal
+Williams,18,Autódromo José Carlos Pace,Brazil
+Williams,3,Bahrain International Circuit,Bahrain
+Williams,73,Baku City Circuit,Azerbaijan
+Williams,7,Circuit Gilles Villeneuve,Canada
+Williams,34,Circuit Paul Ricard,France
+Williams,4,Circuit de Barcelona-Catalunya,Spain
+Williams,6,Circuit de Monaco,Monaco
+Williams,13,Circuit de Spa-Francorchamps,Belgium
+Williams,69,Circuit of the Americas,USA
+Williams,10,Hockenheimring,Germany
+Williams,11,Hungaroring,Hungary
+Williams,5,Istanbul Park,Turkey
+Williams,15,Marina Bay Street Circuit,Singapore
+Williams,20,Nürburgring,Germany
+Williams,70,Red Bull Ring,Austria
+Williams,2,Sepang International Circuit,Malaysia
+Williams,17,Shanghai International Circuit,China
+Williams,9,Silverstone Circuit,UK
+Williams,71,Sochi Autodrom,Russia
+Williams,22,Suzuka Circuit,Japan
+Williams,24,Yas Marina Circuit,UAE

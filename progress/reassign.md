@@ -78,3 +78,51 @@ Muhammad Al Fikri Akbar 10, Azizul Rizki Mahadi 10.**
 | Abdul Hafidz | T-04, T-05, T-08, T-20, T-25, T-26, T-27, T-28, T-30, T-31 |
 | Muhammad Al Fikri Akbar | T-06, T-10, T-11, T-12, T-13, T-15, T-18, T-19, T-21, T-23 |
 | Azizul Rizki Mahadi | T-02, T-03, T-07, T-09, T-14, T-16, T-17, T-22, T-24, T-29 |
+
+
+## 2026-12-13 — Farhan dan Alfa dimasukkan kembali (revisi 5 orang)
+
+**Dasar:** instruksi Farhan Dwi Saputra pada 2026-12-13 agar dirinya dan Alfa Julyana
+ada di kelompok. Ini menggantikan roster 3 orang hasil T-33 untuk pekerjaan yang belum
+dikerjakan. Ticket selesai/review T-00–T-05, T-32, dan T-33 tidak diubah pemiliknya.
+
+**Roster revisi:** Abdul Hafidz (ketua), Muhammad Al Fikri Akbar, Azizul Rizki Mahadi,
+Farhan Dwi Saputra, Alfa Julyana.
+
+**Status persetujuan:** belum tercatat disetujui ketua dan dosen. Soal PjBL menyebut
+kelompok 3–4 orang dan pergantian anggota memerlukan persetujuan dosen, sehingga roster
+5 orang ini harus dikonfirmasi tertulis sebelum pendaftaran diperbarui. NIM Alfa Julyana 2401020007 (diberikan Farhan pada 2026-12-13).
+
+**Pemilik ticket yang belum dikerjakan setelah revisi:**
+
+| Ticket | Pemilik baru |
+|---|---|
+| T-06 | Farhan Dwi Saputra |
+| T-07 | Alfa Julyana |
+| T-08 | Abdul Hafidz |
+| T-09 | Azizul Rizki Mahadi |
+| T-10 | Muhammad Al Fikri Akbar |
+| T-11 | Muhammad Al Fikri Akbar |
+| T-12 | Muhammad Al Fikri Akbar |
+| T-13 | Muhammad Al Fikri Akbar |
+| T-14 | Azizul Rizki Mahadi |
+| T-15 | Farhan Dwi Saputra |
+| T-16 | Alfa Julyana |
+| T-17 | Alfa Julyana |
+| T-18 | Farhan Dwi Saputra |
+| T-19 | Muhammad Al Fikri Akbar |
+| T-20 | Abdul Hafidz |
+| T-21 | Farhan Dwi Saputra |
+| T-22 | Azizul Rizki Mahadi |
+| T-23 | Muhammad Al Fikri Akbar |
+| T-24 | Alfa Julyana |
+| T-25 | Abdul Hafidz |
+| T-26 | Abdul Hafidz |
+| T-27 | Farhan Dwi Saputra |
+| T-28 | Azizul Rizki Mahadi |
+| T-29 | Azizul Rizki Mahadi |
+| T-30 | Alfa Julyana |
+| T-31 | Abdul Hafidz |
+
+Porsi T-06–T-31: Abdul Hafidz 5, Muhammad Al Fikri Akbar 6, Azizul Rizki Mahadi 5,
+Farhan Dwi Saputra 5, Alfa Julyana 5.

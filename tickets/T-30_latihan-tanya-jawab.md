@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Abdul Hafidz**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-30 — Latihan tanya jawab
 
 | | |
 |---|---|
-| **Pemilik** | Abdul Hafidz |
+| **Pemilik** | Alfa Julyana |
 | **Prasyarat** | T-29 selesai |
 | **Estimasi** | 2 jam |
 

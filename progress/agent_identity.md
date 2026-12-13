@@ -13,3 +13,4 @@
 | 2026-12-02 | Abdul Hafidz | OpenCode — DeepSeek V4.1 Flash Free | T-33 | |
 | 2026-12-03 | Abdul Hafidz | OpenCode — DeepSeek V4.1 Flash Free | T-04 | 2026-12-03 00:35 |
 | 2026-12-03 00:52 | Abdul Hafidz | OpenCode — baidu/ernie-5.5-flash-preview:free | T-05 | 2026-12-03 01:00 |
+| 2026-12-13 17:40 | Farhan Dwi Saputra | Muse Spark | revisi roster (tanpa ID ticket) | 2026-12-13 |

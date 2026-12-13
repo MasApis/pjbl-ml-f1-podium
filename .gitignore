@@ -5,16 +5,11 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Data mentah & hasil olahan (unduh ulang lewat scripts/download_data.py)
-data/raw/*
-!data/raw/.gitkeep
+# Dataset proyek ikut di-commit agar dosen dapat menjalankan ulang tanpa Kaggle CLI.
+# Kredensial tetap dilarang di bagian bawah.
 data/processed/
 
-# Artefak model (dibuat ulang, tidak di-commit)
-models/*
-!models/.gitkeep
-*.joblib
-*.pkl
+# Model final dan opsi demo ikut di-commit agar demo langsung berjalan setelah clone.
 
 # Paket pengumpulan (dibuat ulang oleh T-31)
 dist/

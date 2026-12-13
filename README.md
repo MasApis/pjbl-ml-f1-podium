@@ -7,13 +7,13 @@ Data: Formula 1 World Championship (1950–2020), era hybrid **2014–2020**.
 
 | | |
 |---|---|
-| Kelas | `[Kelas]` |
+| Kelas | Rombel A |
 | Nomor kelompok | `[No]` |
 | Ketua | Abdul Hafidz |
-| Anggota | Muhammad Al Fikri Akbar, Azizul Rizki Mahadi |
+| Anggota | Muhammad Al Fikri Akbar, Azizul Rizki Mahadi, Farhan Dwi Saputra, Alfa Julyana |
 | Dosen | Marisha Pertiwi, S.Tr.Kom., M.Kom. |
 
-> `[Kelas]`, `[No]`, dan NIM diisi oleh manusia. Agent dilarang mengarang identitas.
+> Revisi roster 2026-12-13: Farhan Dwi Saputra dan Alfa Julyana dimasukkan kembali atas instruksi Farhan. Kelompok menjadi 5 orang; persetujuan ketua dan dosen masih harus dikonfirmasi. `[No]` kelompok diisi manusia.
 
 ## Baca dulu sebelum bekerja
 
@@ -85,29 +85,33 @@ pjbl-ml-f1-podium/
 └── progress/                  # dokumentasi proses tiap ticket
 ```
 
+## Hasil utama
+
+Decision Tree final memakai criterion entropy, max_depth 5, dan min_samples_leaf 50.
+Pada data uji 2019–2020: ROC-AUC **0,9287**, F1 **0,6516**, precision **0,5153**,
+recall **0,8860**. Logistic Regression memperoleh ROC-AUC 0,9253 dan F1 0,6781,
+sedangkan Dummy memperoleh ROC-AUC 0,5000 dan F1 0. Jadi Decision Tree unggul tipis
+pada AUC, tetapi kalah F1 dari baseline linear.
+
 ## Cara menjalankan
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+Windows PowerShell, dari akar repositori:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-
-# 1. Unduh dataset ke data/raw/ (butuh Kaggle CLI) atau unduh manual dari Kaggle
-python scripts/download_data.py
 python scripts/download_data.py --check
-
-# 2. Cek angka dataset
 python scripts/cek_dataset.py
-
-# 3. Jalankan notebook berurutan
+python scripts/run_experiment.py
 jupyter notebook
-#    notebooks/01_eda.ipynb
-#    notebooks/02_preprocessing.ipynb
-#    notebooks/03_modeling_evaluation.ipynb
-
-# 4. Opsional: demo
 streamlit run app/app.py
 ```
+
+Jalankan notebook berurutan: `01_eda.ipynb`, `02_preprocessing.ipynb`, lalu
+`03_modeling_evaluation.ipynb`. Jika CSV belum ada, unduh snapshot Kaggle version 10
+sesuai `data/README_data.md` ke `data/raw/`. Dataset bersih hasil penggabungan juga
+tersedia di `data/dataset_bersih_2014_2020.csv`.
 
 ## Dataset
 
@@ -127,33 +131,33 @@ Satu baris hanya boleh diubah oleh pemilik ticket-nya.
 | T-02 | Unduh dataset & sumber data | Azizul Rizki Mahadi | selesai | [doc](progress/T-02_dataset.md) | `90bc983` | 2026-12-02 |
 | T-03 | Data dictionary & angka formulir | Azizul Rizki Mahadi | selesai | [doc](progress/T-03_data-dictionary.md) | `d412c6f` | 2026-12-02 |
 | T-04 | Pendaftaran metode & dataset | Abdul Hafidz | selesai | [doc](progress/T-04_pendaftaran.md) | `c2096c4` | 2026-12-03 |
-| T-05 | Rumusan masalah & metrik | Abdul Hafidz | review | [doc](progress/T-05_rumusan-masalah.md) | `c4a536a` | 2026-12-03 |
-| T-06 | Teori Decision Tree | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-07 | Teori baseline & metrik | Azizul Rizki Mahadi | belum | — | — | — |
-| T-08 | Rakit proposal & slide singkat | Abdul Hafidz | belum | — | — | — |
-| T-09 | Notebook EDA & temuan | Azizul Rizki Mahadi | belum | — | — | — |
-| T-10 | Fitur riwayat & pra-pemrosesan | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-11 | Split waktu & pipeline | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-12 | Latih 3 model & CV awal | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-13 | Tuning Decision Tree & LR | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-14 | Evaluasi final data uji | Azizul Rizki Mahadi | belum | — | — | — |
-| T-15 | Feature importance & pohon | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-16 | Analisis kesalahan | Azizul Rizki Mahadi | belum | — | — | — |
-| T-17 | Keterbatasan & kesimpulan | Azizul Rizki Mahadi | belum | — | — | — |
-| T-18 | Decision Tree dari nol (opsional) | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-19 | Model tersimpan & demo (opsional) | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-20 | Bab Pendahuluan | Abdul Hafidz | belum | — | — | — |
-| T-21 | Bab Landasan Teori | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-22 | Bab Data & EDA | Azizul Rizki Mahadi | belum | — | — | — |
-| T-23 | Bab Metodologi | Muhammad Al Fikri Akbar | belum | — | — | — |
-| T-24 | Bab Hasil & Pembahasan | Azizul Rizki Mahadi | belum | — | — | — |
-| T-25 | Pustaka APA & verifikasi | Abdul Hafidz | belum | — | — | — |
-| T-26 | Integrasi laporan & PDF | Abdul Hafidz | belum | — | — | — |
-| T-27 | Review silang laporan | Abdul Hafidz | belum | — | — | — |
-| T-28 | Review kode & reproduksibilitas | Abdul Hafidz | belum | — | — | — |
-| T-29 | Slide presentasi 10 menit | Azizul Rizki Mahadi | belum | — | — | — |
-| T-30 | Latihan tanya jawab | Abdul Hafidz | belum | — | — | — |
-| T-31 | Paket ZIP & pengumpulan | Abdul Hafidz | belum | — | — | — |
+| T-05 | Rumusan masalah & metrik | Abdul Hafidz | review | [doc](progress/T-05_rumusan-masalah.md) | — | 2026-12-13 |
+| T-06 | Teori Decision Tree | Farhan Dwi Saputra | review | [doc](progress/T-06_draf-teori-decision-tree.md) | — | 2026-12-13 |
+| T-07 | Teori baseline & metrik | Alfa Julyana | review | [doc](progress/T-07_draf-teori-baseline-dan-metrik-evaluasi.md) | — | 2026-12-13 |
+| T-08 | Rakit proposal & slide singkat | Abdul Hafidz | review | [doc](progress/T-08_rakit-proposal-3-5-halaman-dan-slide-singkat.md) | — | 2026-12-13 |
+| T-09 | Notebook EDA & temuan | Azizul Rizki Mahadi | review | [doc](progress/T-09_notebook-eda-dan-catatan-temuan.md) | — | 2026-12-13 |
+| T-10 | Fitur riwayat & pra-pemrosesan | Muhammad Al Fikri Akbar | review | [doc](progress/T-10_fitur-riwayat-dan-notebook-pra-pemrosesan.md) | — | 2026-12-13 |
+| T-11 | Split waktu & pipeline | Muhammad Al Fikri Akbar | review | [doc](progress/T-11_split-waktu-dan-pipeline-anti-kebocoran.md) | — | 2026-12-13 |
+| T-12 | Latih 3 model & CV awal | Muhammad Al Fikri Akbar | review | [doc](progress/T-12_latih-tiga-model-dan-validasi-silang-awal.md) | — | 2026-12-13 |
+| T-13 | Tuning Decision Tree & LR | Muhammad Al Fikri Akbar | review | [doc](progress/T-13_tuning-hiperparameter-decision-tree-dan-logistic-regression.md) | — | 2026-12-13 |
+| T-14 | Evaluasi final data uji | Azizul Rizki Mahadi | review | [doc](progress/T-14_evaluasi-final-pada-data-uji.md) | — | 2026-12-13 |
+| T-15 | Feature importance & pohon | Farhan Dwi Saputra | review | [doc](progress/T-15_feature-importance-visualisasi-pohon-dan-aturan.md) | — | 2026-12-13 |
+| T-16 | Analisis kesalahan | Alfa Julyana | review | [doc](progress/T-16_analisis-kesalahan-pada-data-uji.md) | — | 2026-12-13 |
+| T-17 | Keterbatasan & kesimpulan | Alfa Julyana | review | [doc](progress/T-17_keterbatasan-kesimpulan-dan-saran.md) | — | 2026-12-13 |
+| T-18 | Decision Tree dari nol (opsional) | Farhan Dwi Saputra | review | [doc](progress/T-18_decision-tree-dari-nol-opsional.md) | — | 2026-12-13 |
+| T-19 | Model tersimpan & demo (opsional) | Muhammad Al Fikri Akbar | review | [doc](progress/T-19_simpan-model-dan-demo-streamlit-opsional.md) | — | 2026-12-13 |
+| T-20 | Bab Pendahuluan | Abdul Hafidz | review | [doc](progress/T-20_bab-pendahuluan-laporan.md) | — | 2026-12-13 |
+| T-21 | Bab Landasan Teori | Farhan Dwi Saputra | review | [doc](progress/T-21_bab-landasan-teori-laporan.md) | — | 2026-12-13 |
+| T-22 | Bab Data & EDA | Azizul Rizki Mahadi | review | [doc](progress/T-22_bab-deskripsi-dan-eksplorasi-data.md) | — | 2026-12-13 |
+| T-23 | Bab Metodologi | Muhammad Al Fikri Akbar | review | [doc](progress/T-23_bab-metodologi.md) | — | 2026-12-13 |
+| T-24 | Bab Hasil & Pembahasan | Alfa Julyana | review | [doc](progress/T-24_bab-hasil-pembahasan-keterbatasan-dan-kesimpulan.md) | — | 2026-12-13 |
+| T-25 | Pustaka APA & verifikasi | Abdul Hafidz | review | [doc](progress/T-25_daftar-pustaka-apa-dan-verifikasi-referensi.md) | — | 2026-12-13 |
+| T-26 | Integrasi laporan & PDF | Abdul Hafidz | review | [doc](progress/T-26_integrasi-laporan-final-dan-pdf.md) | — | 2026-12-13 |
+| T-27 | Review silang laporan | Farhan Dwi Saputra | review | [doc](progress/T-27_review-silang-laporan.md) | — | 2026-12-13 |
+| T-28 | Review kode & reproduksibilitas | Azizul Rizki Mahadi | review | [doc](progress/T-28_review-silang-kode-dan-reproduksibilitas.md) | — | 2026-12-13 |
+| T-29 | Slide presentasi 10 menit | Azizul Rizki Mahadi | review | [doc](progress/T-29_slide-presentasi-10-menit.md) | — | 2026-12-13 |
+| T-30 | Latihan tanya jawab | Alfa Julyana | review | [doc](progress/T-30_latihan-tanya-jawab.md) | — | 2026-12-13 |
+| T-31 | Paket ZIP & pengumpulan | Abdul Hafidz | review | [doc](progress/T-31_paket-zip-final-dan-pengumpulan-lms.md) | — | 2026-12-13 |
 | T-32 | Penyesuaian komposisi kelompok | Abdul Hafidz | selesai | [doc](progress/T-32_penyesuaian-komposisi-kelompok.md) | `87d2a9e` | 2026-12-02 |
 | T-33 | Revisi komposisi & pemerataan porsi | Abdul Hafidz | selesai | [doc](progress/T-33_revisi-komposisi-kelompok.md) | `9b081fe` | 2026-12-02 |
 

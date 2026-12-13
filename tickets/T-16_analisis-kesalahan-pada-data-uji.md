@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-16 — Analisis kesalahan pada data uji
 
 | | |
 |---|---|
-| **Pemilik** | Azizul Rizki Mahadi |
+| **Pemilik** | Alfa Julyana |
 | **Prasyarat** | T-14 selesai |
 | **Estimasi** | 2–3 jam |
 

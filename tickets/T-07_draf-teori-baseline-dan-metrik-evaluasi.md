@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Azizul Rizki Mahadi**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Alfa Julyana**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-07 — Draf teori baseline dan metrik evaluasi
 
 | | |
 |---|---|
-| **Pemilik** | Azizul Rizki Mahadi |
+| **Pemilik** | Alfa Julyana |
 | **Prasyarat** | T-04 selesai |
 | **Estimasi** | 90 menit |
 

@@ -1,0 +1,206 @@
+{
+  "rows": 2827,
+  "podium": 414,
+  "podium_rate": 0.14644499469402192,
+  "train_rows": 2067,
+  "test_rows": 760,
+  "train_podium_rate": 0.14513788098693758,
+  "test_podium_rate": 0.15,
+  "missing": {
+    "grid": 0,
+    "driver_form": 27,
+    "constructor_form": 8,
+    "constructor": 0,
+    "circuitId": 0,
+    "podium": 0
+  },
+  "constructors": 17,
+  "circuits": 27,
+  "drivers": 48,
+  "races": 138,
+  "corr_grid_podium": -0.5201096286530358,
+  "corr_driver_form_podium": 0.6098823070010986,
+  "corr_constructor_form_podium": 0.6210340968640132,
+  "top_constructor": {
+    "constructor": "Mercedes",
+    "rasio_podium": 0.7391304347826086,
+    "jumlah": 276,
+    "podium": 204
+  },
+  "grid_1_rate": 0.8260869565217391,
+  "grid_top5_rate": 0.5166908563134979,
+  "grid_over10_rate": 0.008971704623878536,
+  "best_dt_params": {
+    "clf__ccp_alpha": 0.0,
+    "clf__criterion": "entropy",
+    "clf__max_depth": 5,
+    "clf__min_samples_leaf": 50
+  },
+  "best_dt_cv_auc": 0.9412210719658032,
+  "best_lr_params": {
+    "clf__C": 0.1
+  },
+  "best_lr_cv_auc": 0.9440955192783576,
+  "test_metrics": [
+    {
+      "model": "Dummy",
+      "accuracy": 0.85,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    },
+    {
+      "model": "Logistic Regression (tuned)",
+      "accuracy": 0.8763157894736842,
+      "precision": 0.5561797752808989,
+      "recall": 0.868421052631579,
+      "f1": 0.678082191780822,
+      "roc_auc": 0.9253367552006954
+    },
+    {
+      "model": "Decision Tree (tuned)",
+      "accuracy": 0.8578947368421053,
+      "precision": 0.5153061224489796,
+      "recall": 0.8859649122807017,
+      "f1": 0.6516129032258065,
+      "roc_auc": 0.9286771495301722
+    }
+  ],
+  "confusion": {
+    "tn": 551,
+    "fp": 95,
+    "fn": 13,
+    "tp": 101
+  },
+  "auc_train_dt": 0.9489888700245237,
+  "auc_test_dt": 0.9286771495301722,
+  "top_features": {
+    "num__constructor_form": 0.7373443298939951,
+    "num__grid": 0.2330245295559455,
+    "num__driver_form": 0.012800608610419833,
+    "cat__circuitId_9": 0.011667075514216045,
+    "cat__constructor_Mercedes": 0.00509113983891699,
+    "cat__constructor_Red Bull": 7.231658650657005e-05,
+    "cat__constructor_Caterham": 0.0,
+    "cat__constructor_Haas F1 Team": 0.0,
+    "cat__constructor_Force India": 0.0,
+    "cat__constructor_Ferrari": 0.0
+  },
+  "fn": {
+    "jumlah": 13,
+    "grid_median": 8.0,
+    "grid_mean": 8.846153846153847,
+    "tim_terbanyak": {
+      "Toro Rosso": 2,
+      "Ferrari": 2,
+      "Racing Point": 2
+    }
+  },
+  "fp": {
+    "jumlah": 95,
+    "grid_median": 4.0,
+    "grid_mean": 4.894736842105263,
+    "tim_terbanyak": {
+      "Ferrari": 27,
+      "Red Bull": 20,
+      "Mercedes": 19
+    }
+  },
+  "fn_examples": [
+    {
+      "year": 2019,
+      "race_name": "German Grand Prix",
+      "driverRef": "kvyat",
+      "constructor": "Toro Rosso",
+      "grid": 14,
+      "prob_podium": 0.0
+    },
+    {
+      "year": 2019,
+      "race_name": "Brazilian Grand Prix",
+      "driverRef": "sainz",
+      "constructor": "McLaren",
+      "grid": 20,
+      "prob_podium": 0.0
+    },
+    {
+      "year": 2020,
+      "race_name": "Turkish Grand Prix",
+      "driverRef": "vettel",
+      "constructor": "Ferrari",
+      "grid": 11,
+      "prob_podium": 0.0
+    },
+    {
+      "year": 2020,
+      "race_name": "Italian Grand Prix",
+      "driverRef": "gasly",
+      "constructor": "AlphaTauri",
+      "grid": 10,
+      "prob_podium": 0.06207187269469908
+    },
+    {
+      "year": 2020,
+      "race_name": "Sakhir Grand Prix",
+      "driverRef": "stroll",
+      "constructor": "Racing Point",
+      "grid": 10,
+      "prob_podium": 0.06207187269469908
+    }
+  ],
+  "fp_examples": [
+    {
+      "year": 2019,
+      "race_name": "German Grand Prix",
+      "driverRef": "hamilton",
+      "constructor": "Mercedes",
+      "grid": 1,
+      "prob_podium": 0.9750549924031113
+    },
+    {
+      "year": 2020,
+      "race_name": "Italian Grand Prix",
+      "driverRef": "hamilton",
+      "constructor": "Mercedes",
+      "grid": 1,
+      "prob_podium": 0.9750549924031113
+    },
+    {
+      "year": 2020,
+      "race_name": "Eifel Grand Prix",
+      "driverRef": "bottas",
+      "constructor": "Mercedes",
+      "grid": 1,
+      "prob_podium": 0.9750549924031113
+    },
+    {
+      "year": 2020,
+      "race_name": "Sakhir Grand Prix",
+      "driverRef": "bottas",
+      "constructor": "Mercedes",
+      "grid": 1,
+      "prob_podium": 0.9750549924031113
+    },
+    {
+      "year": 2019,
+      "race_name": "German Grand Prix",
+      "driverRef": "bottas",
+      "constructor": "Mercedes",
+      "grid": 3,
+      "prob_podium": 0.9430137581069712
+    }
+  ],
+  "from_scratch": [
+    {
+      "model": "Decision Tree dari nol (fitur numerik)",
+      "roc_auc": 0.9169721905382652,
+      "f1": 0.7149321266968326
+    },
+    {
+      "model": "DecisionTreeClassifier sklearn (fitur numerik)",
+      "roc_auc": 0.9108277660094509,
+      "f1": 0.7149321266968326
+    }
+  ]
+}

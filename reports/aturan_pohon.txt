@@ -1,0 +1,43 @@
+|--- num__constructor_form <= 0.15
+|   |--- num__grid <= 7.50
+|   |   |--- num__grid <= 5.50
+|   |   |   |--- class: 1
+|   |   |--- num__grid >  5.50
+|   |   |   |--- num__grid <= 6.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- num__grid >  6.50
+|   |   |   |   |--- class: 0
+|   |--- num__grid >  7.50
+|   |   |--- num__grid <= 10.50
+|   |   |   |--- num__grid <= 8.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- num__grid >  8.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- num__grid >  10.50
+|   |   |   |--- cat__circuitId_9 <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__circuitId_9 >  0.50
+|   |   |   |   |--- class: 0
+|--- num__constructor_form >  0.15
+|   |--- num__grid <= 3.50
+|   |   |--- cat__constructor_Mercedes <= 0.50
+|   |   |   |--- num__grid <= 2.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- num__grid >  2.50
+|   |   |   |   |--- class: 1
+|   |   |--- cat__constructor_Mercedes >  0.50
+|   |   |   |--- num__grid <= 1.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- num__grid >  1.50
+|   |   |   |   |--- class: 1
+|   |--- num__grid >  3.50
+|   |   |--- num__driver_form <= 0.37
+|   |   |   |--- cat__constructor_Red Bull <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__constructor_Red Bull >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- num__driver_form >  0.37
+|   |   |   |--- num__grid <= 6.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- num__grid >  6.50
+|   |   |   |   |--- class: 1

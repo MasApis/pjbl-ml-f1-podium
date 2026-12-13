@@ -1,11 +1,11 @@
 > Kembali ke [indeks ticket](README.md).
-> Pemilik: **Muhammad Al Fikri Akbar**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
+> Pemilik: **Farhan Dwi Saputra**. Aturan kepemilikan: `AGENTS.md` Bagian 3.
 
 # T-15 — Feature importance, visualisasi pohon, dan aturan
 
 | | |
 |---|---|
-| **Pemilik** | Muhammad Al Fikri Akbar |
+| **Pemilik** | Farhan Dwi Saputra |
 | **Prasyarat** | T-14 selesai |
 | **Estimasi** | 2 jam |
 

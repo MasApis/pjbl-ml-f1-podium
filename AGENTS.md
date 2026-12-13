@@ -42,20 +42,23 @@ Agent yang melewati urutan ini dianggap belum siap bekerja dan **tidak boleh** m
 
 ---
 
-## 2. Siapa kami (3 orang, sudah final)
+## 2. Siapa kami (5 orang, revisi 2026-12-13 — menunggu persetujuan ketua dan dosen)
 
 | Nama | Peran | Fokus utama |
 |---|---|---|
 | **Abdul Hafidz** | Ketua kelompok | Koordinasi dosen, pendaftaran, proposal, bab pendahuluan, integrasi laporan, pustaka, review kode, Q&A, pengumpulan ZIP |
-| **Muhammad Al Fikri Akbar** | Model & pipeline | Teori Decision Tree, `src/features.py`, split waktu, pipeline anti-leakage, modeling, tuning, feature importance, Decision Tree dari nol, metodologi, demo |
-| **Azizul Rizki Mahadi** | Data & evaluasi | Dataset, sumber/lisensi, data dictionary, EDA, teori baseline, evaluasi model, analisis kesalahan, kesimpulan, bab data & hasil, review laporan, slide |
+| **Muhammad Al Fikri Akbar** | Model & pipeline | `src/features.py`, split waktu, pipeline anti-leakage, modeling, tuning, metodologi, demo |
+| **Azizul Rizki Mahadi** | Data & evaluasi | Dataset, sumber/lisensi, data dictionary, EDA, evaluasi model, bab data, review kode, slide |
+| **Farhan Dwi Saputra** | Teori & interpretasi model | Teori Decision Tree, feature importance, Decision Tree dari nol, bab landasan teori, review laporan |
+| **Alfa Julyana** | Baseline & analisis hasil | Teori baseline dan metrik, analisis kesalahan, keterbatasan dan kesimpulan, bab hasil, latihan tanya jawab |
 
 Kepemilikan ticket per orang ada di `tickets/README.md` dan di header setiap file ticket.
 **Satu ticket hanya punya satu pemilik dan satu file.**
 
-Catatan: soal menyebut kelompok 3–4 orang, jadi komposisi 3 orang sudah sesuai. Riwayat
-perubahan komposisi (Alfa Julyana dan Farhan Dwi Saputra keluar) ada di
-`progress/reassign.md`.
+Catatan: soal menyebut kelompok 3–4 orang. Revisi 2026-12-13 memasukkan kembali Farhan
+Dwi Saputra dan Alfa Julyana atas instruksi Farhan sehingga kelompok menjadi 5 orang.
+Komposisi ini **belum** tercatat disetujui ketua dan dosen; konfirmasi tertulis wajib
+sebelum pendaftaran diperbarui. Riwayat perubahan ada di `progress/reassign.md`.
 
 ---
 
@@ -66,7 +69,7 @@ perubahan komposisi (Alfa Julyana dan Farhan Dwi Saputra keluar) ada di
 Pada pesan pertama setiap sesi, agent **wajib** bertanya:
 
 > "Saya mewakili siapa? Sebutkan salah satu dari: Abdul Hafidz,
-> Muhammad Al Fikri Akbar, Azizul Rizki Mahadi."
+> Muhammad Al Fikri Akbar, Azizul Rizki Mahadi, Farhan Dwi Saputra, Alfa Julyana."
 
 Agent **tidak boleh** menebak, mengasumsikan "ketua", atau memakai nama dari sesi sebelumnya.
 

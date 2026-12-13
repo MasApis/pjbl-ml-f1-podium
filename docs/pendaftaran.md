@@ -8,7 +8,7 @@
 | Nama kelompok / nomor | HDP |
 | Kelas | Rombel A |
 | Ketua kelompok (nama, NIM) | Abdul Hafidz(2401020051) |
-| Anggota (nama, NIM) | Muhammad Al Fikri Akbar(2401020031),  Azizul Rizki Mahadi(2401020022) |
+| Anggota (nama, NIM) | Muhammad Al Fikri Akbar(2401020031), Azizul Rizki Mahadi(2401020022), Farhan Dwi Saputra(2401020013), Alfa Julyana(2401020007) |
 | Metode utama | Decision Tree |
 | Metode baseline | Logistic Regression + Dummy classifier |
 | Jenis tugas | Klasifikasi biner (podium / bukan podium) |
@@ -30,3 +30,7 @@
 | Metode disetujui | disetujuan |
 | Catatan dosen | tidak ada |
 | Bukti | `docs/bukti/Screenshot_2026-12-03_00-20-09.png` |
+
+## Revisi roster 2026-12-13
+
+Farhan Dwi Saputra dan Alfa Julyana dimasukkan kembali atas instruksi Farhan. Pendaftaran awal yang terkirim pada 2026-12-03 masih berisi roster 3 orang. Revisi menjadi 5 orang ini belum tercatat dikirim ulang dan belum disetujui ketua/dosen.

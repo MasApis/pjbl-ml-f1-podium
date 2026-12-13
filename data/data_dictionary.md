@@ -25,5 +25,5 @@ atau merupakan sumber target.
 | Jumlah baris setelah merge + filter 2014–2020 | 2827 |
 | Jumlah fitur input | 5 |
 | Proporsi kelas podium | 0.1464 (414 dari 2827 baris; kelas bukan podium 0.8536 / 2413 baris) |
-| Nilai kosong pada fitur | Belum dihitung pada T-03; diperiksa pada T-10 |
+| Nilai kosong pada fitur | driver_form 27 baris; constructor_form 8 baris; fitur lain 0 |
 | Penanganan nilai kosong | imputasi median di dalam Pipeline (data latih saja) |

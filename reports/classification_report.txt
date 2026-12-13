@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+bukan podium     0.9770    0.8529    0.9107       646
+      podium     0.5153    0.8860    0.6516       114
+
+    accuracy                         0.8579       760
+   macro avg     0.7461    0.8695    0.7812       760
+weighted avg     0.9077    0.8579    0.8719       760

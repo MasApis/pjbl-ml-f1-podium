@@ -1,0 +1,7 @@
+# Baseline dan Metrik Evaluasi
+
+Dummy classifier adalah batas bawah paling sederhana. Model ini selalu menebak kelas terbanyak pada data latih, yaitu bukan podium. Karena hanya 14,64% baris berlabel podium, tebakan selalu bukan podium dapat memperoleh akurasi tinggi tetapi tidak menemukan satu pun podium. Baseline ini penting untuk menunjukkan bahwa akurasi saja tidak cukup pada data tidak seimbang.
+
+Logistic Regression adalah baseline yang lebih serius. Model ini menggabungkan fitur secara linear, mengubah skor gabungan menjadi peluang dengan fungsi sigmoid, dan mempelajari koefisien tiap fitur. Fitur numerik diskalakan agar koefisien lebih sebanding, sedangkan tim dan sirkuit diubah menjadi one-hot. Berbeda dengan Decision Tree yang membuat pertanyaan berjenjang, Logistic Regression mengasumsikan pengaruh fitur terhadap log-odds bersifat aditif. Perbandingan keduanya menunjukkan apakah pola bertingkat pohon benar-benar membantu.
+
+Metrik utama yang ditetapkan sejak awal adalah ROC-AUC dan F1 kelas podium. ROC-AUC menilai kemampuan model mengurutkan baris podium di atas baris bukan podium pada berbagai ambang. Precision menjawab berapa bagian tebakan podium yang benar, recall menjawab berapa bagian podium sebenarnya yang berhasil ditemukan, dan F1 adalah rata-rata harmonik precision dan recall. Confusion matrix merinci true positive, false positive, false negative, dan true negative agar jenis kesalahan terlihat. Kurva precision–recall melengkapi ROC karena kelas podium adalah minoritas.
